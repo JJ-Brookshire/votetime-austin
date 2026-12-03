@@ -1,0 +1,19 @@
+name: backfill-tlo
+on:
+  workflow_dispatch:
+    inputs:
+      sessions: {description: "Legislative sessions, space separated", default: "90R"}
+concurrency: {group: archive-writes, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch official TLO Filed Bills reports (proves Actions reaches capitol.texas.gov)
+        run: python3 scripts/backfill_tlo.py ${{ inputs.sessions }}
+      - run: python3 scripts/build_index.py
+      - run: |
+          git config user.name "votetime-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A; git diff --cached --quiet || git commit -m "backfill TLO filed bills $(date -u +%F)"
+          git pull --rebase -q; git push

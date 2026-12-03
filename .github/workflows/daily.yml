@@ -1,16 +1,23 @@
 name: daily-snapshot
 on:
-  schedule: [{cron: "30 5 * * *"}, {cron: "30 23 * * 1-5"}]   # UTC: ~11:30pm CST nightly + 5:30pm CST weekdays
+  schedule: [{cron: "30 5 * * *"}, {cron: "30 23 * * 1-5"}]   # UTC: 11:30pm CST nightly + 5:30pm CST weekdays
   workflow_dispatch: {}
+concurrency: {group: archive-writes, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
   snap:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/snapshot.py
-      - run: python3 scripts/backfill_legiscan.py && python3 scripts/build_index.py
+      - name: RSS snapshot (raw + parsed)
+        run: python3 scripts/snapshot.py
+      - name: Refresh filed-bill reports from TLO (no key)
+        run: python3 scripts/backfill_tlo.py 90R
+      - name: Optional LegiScan backfill (only if LEGISCAN_KEY secret exists)
+        run: python3 scripts/backfill_legiscan.py
         env: {LEGISCAN_KEY: "${{ secrets.LEGISCAN_KEY }}"}
+      - run: python3 scripts/build_index.py
       - run: |
           git config user.name "votetime-bot"; git config user.email "bot@users.noreply.github.com"
-          git add -A; git diff --cached --quiet || git commit -m "snapshot $(date -u +%F)"; git push
+          git add -A; git diff --cached --quiet || git commit -m "snapshot $(date -u +%F)"
+          git pull --rebase -q; git push
