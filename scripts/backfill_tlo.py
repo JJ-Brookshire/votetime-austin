@@ -57,7 +57,8 @@ def main():
             k=known.get((sess,x["id"]))
             if k and k.get("filed") and "subjects" in k and (k.get("author") or not x["author"]): continue
             need.append(x)
-        print("history pages to fetch:",len(need),flush=True)
+        need=need[:int(os.environ.get("MAX_HIST","80"))]   # TLO throttles after ~100 history pages; subjects accrue run by run
+        print("history pages to fetch (capped):",len(need),flush=True)
         budget=float(os.environ.get("HIST_BUDGET","420")); t0=time.time(); done=[0]
         need.sort(key=lambda x: x["lastAction"].endswith(" Filed"))   # bills that moved past Filed first
         def job(x):
@@ -65,7 +66,7 @@ def main():
             try: x["hist"]=history(sess,x["key"]); done[0]+=1
             except Exception as e: print("FAIL history",x["key"],e,flush=True)
             if done[0]%100==0: print("history fetched",done[0],round(time.time()-t0),"s",flush=True)
-        with ThreadPoolExecutor(6) as ex: list(ex.map(job,need))
+        with ThreadPoolExecutor(3) as ex: list(ex.map(job,need))
         for x in rows:
             hs=x.get("hist") or {}; old=known.get((sess,x["id"]),{})
             filed=old.get("filed") or hs.get("filed") or (iso(x["lastAction"][:10]) if x["lastAction"].endswith(" Filed") else "")
