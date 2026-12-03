@@ -7,11 +7,12 @@ concurrency: {group: archive-writes, cancel-in-progress: false}
 permissions: {contents: write}
 jobs:
   backfill:
+    timeout-minutes: 20
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Fetch official TLO Filed Bills reports (proves Actions reaches capitol.texas.gov)
-        run: python3 scripts/backfill_tlo.py ${{ inputs.sessions }}
+        run: python3 -u scripts/backfill_tlo.py ${{ inputs.sessions }}
       - run: python3 scripts/build_index.py
       - run: |
           git config user.name "votetime-bot"; git config user.email "bot@users.noreply.github.com"

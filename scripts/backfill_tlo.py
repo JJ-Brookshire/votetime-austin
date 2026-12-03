@@ -10,11 +10,11 @@ import os,re,sys,json,gzip,html,glob,time,urllib.request
 from concurrent.futures import ThreadPoolExecutor
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA={"User-Agent":"Mozilla/5.0 VoteTime-archive"}
-def get(u,tries=4):
+def get(u,tries=2):
     for i in range(tries):
-        try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read().decode("utf-8","replace")
+        try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=25).read().decode("utf-8","replace")
         except Exception as e:
-            err=e; time.sleep(2*(i+1))
+            err=e; time.sleep(1)
     raise err
 T=lambda s:html.unescape(re.sub(r"<[^>]+>","",s)).replace("\xa0"," ").strip()
 def iso(d): m,dd,y=d.split("/"); return f"{y}-{m}-{dd}"
@@ -58,18 +58,23 @@ def main():
             if k and k.get("filed") and "subjects" in k and (k.get("author") or not x["author"]): continue
             need.append(x)
         print("history pages to fetch:",len(need),flush=True)
+        budget=float(os.environ.get("HIST_BUDGET","420")); t0=time.time(); done=[0]
+        need.sort(key=lambda x: x["lastAction"].endswith(" Filed"))   # bills that moved past Filed first
         def job(x):
-            try: x["hist"]=history(sess,x["key"])
-            except Exception as e: print("FAIL history",x["key"],e,file=sys.stderr)
+            if time.time()-t0>budget: return
+            try: x["hist"]=history(sess,x["key"]); done[0]+=1
+            except Exception as e: print("FAIL history",x["key"],e,flush=True)
+            if done[0]%100==0: print("history fetched",done[0],round(time.time()-t0),"s",flush=True)
         with ThreadPoolExecutor(6) as ex: list(ex.map(job,need))
         for x in rows:
             hs=x.get("hist") or {}; old=known.get((sess,x["id"]),{})
             filed=old.get("filed") or hs.get("filed") or (iso(x["lastAction"][:10]) if x["lastAction"].endswith(" Filed") else "")
+            if not hs and not old: hs={}
             if not filed: print("no filed date",x["id"],file=sys.stderr); continue
             num=re.sub(r"\D","",x["id"]); pre=x["key"][:len(x["key"])-len(num)]
             text=f"https://capitol.texas.gov/tlodocs/{sess}/billtext/html/{pre}{int(num):05d}I.htm"
             known[(sess,x["id"])]={"id":x["id"],"chamber":x["chamber"],"caption":x["caption"] or hs.get("caption",""),"author":x["author"] or hs.get("author","") or old.get("author",""),
-              "filed":filed,"session":sess,"status":(hs.get("status") or x["lastAction"]),"subjects":hs.get("subjects") or old.get("subjects",[]),
+              "filed":filed,"session":sess,"status":(hs.get("status") or x["lastAction"]),**({"subjects":hs["subjects"]} if "subjects" in hs else ({"subjects":old["subjects"]} if "subjects" in old else {})),
               "link":f"https://capitol.texas.gov/BillLookup/History.aspx?LegSess={sess}&Bill={x['key']}","text":text,"source":"tlo-report"}
     byday={}
     for b in known.values(): byday.setdefault(b["filed"],[]).append(b)
