@@ -1,0 +1,78 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VoteTime Austin Bill Archive</title><base target="_blank"></head><body style="margin:0;padding:12px;background:#fff">
+<!-- VoteTime.org Austin bill archive embed. Paste into a GoDaddy HTML section (Add Section -> Files & Web -> HTML).
+     Data: GitHub Pages (CORS *) https://jj-brookshire.github.io/votetime-austin/index.json + days.json. Search lib: Fuse.js from jsDelivr.
+     Suggested Forced Height: 1400px (never 0). -->
+<div id="vtarc" style="font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;max-width:1000px;margin:0 auto;color:#1c2430">
+<style>
+#vtarc *{box-sizing:border-box}
+#vtarc h2{margin:0 0 .2rem;color:#142947;font-size:1.5rem}
+#vtarc .sub{color:#5c6778;margin:0 0 .8rem;font-size:.95rem}
+#vtarc .bar{display:flex;flex-wrap:wrap;gap:.6rem;background:#142947;border-bottom:4px solid #c48a2c;border-radius:12px;padding:.8rem}
+#vtarc input,#vtarc select{font:inherit;padding:.55rem .65rem;border:1px solid #c1c9d6;border-radius:8px;background:#fff;min-width:0}
+#vtarc #q{flex:1 1 260px}
+#vtarc label{color:#e8c37a;font-size:.8rem;display:flex;flex-direction:column;gap:.15rem}
+#vtarc button{font:inherit;padding:.55rem .9rem;border:0;border-radius:8px;background:#c48a2c;color:#fff;font-weight:600;cursor:pointer;align-self:flex-end}
+#vtarc .meta{margin:.7rem 0;color:#5c6778;font-size:.9rem}
+#vtarc .card{background:#fff;border:1px solid #d5dce6;border-radius:12px;padding:.75rem .9rem;margin:.5rem 0;box-shadow:0 4px 14px rgba(20,41,71,.06)}
+#vtarc .card a.b{font-weight:700;color:#142947;font-size:1.05rem;text-decoration:none;border-bottom:2px solid #c48a2c}
+#vtarc .tag{display:inline-block;font-size:.75rem;background:#eef2f8;color:#142947;border-radius:20px;padding:.1rem .55rem;margin-left:.4rem}
+#vtarc .cap{margin:.35rem 0 .2rem}
+#vtarc .small{color:#5c6778;font-size:.82rem}
+#vtarc .more{display:block;margin:.8rem auto}
+</style>
+<h2>Bill Archive: Find Texas Bills by Day</h2>
+<p class="sub">Search bills filed in the 90th Legislature by bill number, author, subject or words in the caption, or pick the dates they were filed.</p>
+<div class="bar">
+  <label style="flex:1 1 260px">Search<input id="q" type="search" placeholder="e.g. HB 1324, Geren, property tax, Denton" autocomplete="off"></label>
+  <label>Filed from<input id="d1" type="date"></label>
+  <label>Filed to<input id="d2" type="date"></label>
+  <label>Chamber<select id="ch"><option value="">Both</option><option>House</option><option>Senate</option></select></label>
+  <button id="clr" type="button">Clear</button>
+</div>
+<div class="meta" id="meta">Loading bills…</div>
+<div id="res"></div>
+<button class="more" id="more" type="button" style="display:none">Show more</button>
+<p class="small">Source: <a href="https://capitol.texas.gov/Reports/General.aspx" target="_blank" rel="noopener">Texas Legislature Online</a> filed-bill reports, saved daily. Bill links open the official TLO bill page. VoteTime.org is not affiliated with the Texas Legislature.</p>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0/dist/fuse.min.js"></script>
+<script>
+(function(){
+var BASE="https://jj-brookshire.github.io/votetime-austin/", PAGE=40, shown=PAGE, hits=[], fuse, all=[];
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function fmt(d){var p=d.split("-");return p[1]+"/"+p[2]+"/"+p[0]}
+function run(){
+  var q=$("q").value.trim(), a=$("d1").value, b=$("d2").value||a, ch=$("ch").value;
+  if(a&&b&&a>b){var t=a;a=b;b=t}
+  var list;
+  if(q){ var n=q.toUpperCase().replace(/^([A-Z]+)\s*0*(\d+)$/,"$1 $2");
+    var exact=all.filter(function(x){return x.id===n});
+    list=exact.length?exact:fuse.search(q).map(function(r){return r.item}); }
+  else list=all;
+  hits=list.filter(function(x){return (!a||x.filed>=a)&&(!b||x.filed<=b)&&(!ch||x.chamber===ch)});
+  shown=PAGE; draw();
+}
+function draw(){
+  var h=hits.slice(0,shown).map(function(x){
+    return '<div class="card"><a class="b" target="_blank" rel="noopener" href="'+esc(x.link)+'">'+esc(x.id)+'</a><span class="tag">'+esc(x.chamber)+'</span><span class="tag">'+esc(x.session)+'</span>'+
+    '<div class="cap">'+esc(x.caption)+'</div><div class="small">Author: '+esc(x.author||"n/a")+' &middot; Filed '+fmt(x.filed)+(x.status?' &middot; '+esc(x.status):'')+
+    (x.text?' &middot; <a target="_blank" rel="noopener" href="'+esc(x.text)+'">Bill text</a>':'')+'</div></div>'}).join("");
+  $("res").innerHTML=h||'<div class="card">No bills match. Try fewer words or a wider date range.</div>';
+  $("meta").textContent=hits.length+" bill"+(hits.length==1?"":"s")+" found";
+  $("more").style.display=hits.length>shown?"block":"none";
+}
+function fail(e){$("meta").textContent="The bill archive could not be loaded right now. Please try again later."; if(window.console)console.error(e)}
+fetch(BASE+"index.json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){
+  all=d.bills;
+  fuse=new Fuse(all,{keys:[{name:"id",weight:3},{name:"author",weight:2},{name:"caption",weight:2},{name:"subjects",weight:1}],threshold:.3,ignoreLocation:true,minMatchCharLength:2});
+  if(all.length){var mx=all[0].filed,mn=all[all.length-1].filed; ["d1","d2"].forEach(function(i){$(i).min=mn;$(i).max=mx})}
+  run();
+}).catch(fail);
+var tm; $("q").addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(run,200)});
+["d1","d2","ch"].forEach(function(i){$(i).addEventListener("change",run)});
+$("clr").onclick=function(){$("q").value="";$("d1").value="";$("d2").value="";$("ch").value="";run()};
+$("more").onclick=function(){shown+=PAGE;draw()};
+})();
+</script>
+</div>
+
+</body></html>
