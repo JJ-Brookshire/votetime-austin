@@ -7,12 +7,9 @@ jobs:
       - run: |
           mkdir -p out; cd out
           UA="Mozilla/5.0 VoteTime-archive"
-          for id in housefiled senatefiled; do curl -sS -A "$UA" -o $id.html -w "$id %{http_code} %{size_download}\n" "https://capitol.texas.gov/Reports/Report.aspx?LegSess=90R&ID=$id"; done
-          for u in tlodocs/90R/billhistory/xml/HB00101.xml tlodocs/90R/billhistory/HB00101.xml tlodocs/90R/billhistory/xml/HB00101I.xml BillLookup/History.aspx?LegSess=90R\&Bill=HB101; do curl -sS -A "$UA" -L -o h.tmp -w "$u %{http_code} %{size_download}\n" "https://capitol.texas.gov/$u"; head -c 300 h.tmp; echo; done
-          curl -sS -A "$UA" -o l.html -w "ftp-https %{http_code}\n" "https://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB0001_HB0099/HB00001.xml" || true
-          head -c 300 l.html; echo
-          python3 - <<'P'
-          import re
-          t=open('housefiled.html',encoding='utf-8',errors='replace').read()
-          i=t.find('HB 101'); print(t[i-1500:i+1500])
-          P
+          curl -sS -A "$UA" -o housefiled.html "https://capitol.texas.gov/Reports/Report.aspx?LegSess=90R&ID=housefiled"
+          curl -sS -A "$UA" -o senatefiled.html "https://capitol.texas.gov/Reports/Report.aspx?LegSess=90R&ID=senatefiled"
+          curl -sS -A "$UA" -o h101.html "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB101"
+          curl -sS -A "$UA" -o h1324.html "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=90R&Bill=HB1324"
+      - uses: actions/upload-artifact@v4
+        with: {name: probe, path: out}
