@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vote Time - Austin: Texas Legislature</title>
+<!-- VoteTime.org Austin embed. Paste into GoDaddy HTML section (Add Section -> Files & Web -> HTML). Recommended Forced Height: 1800px (use 2200-2600 if cards are clipped during a busy legislative day; never 0). Loads from https://elliscountytexas.com/wp-json/ellis-county-events/v1/tlo-feeds and falls back to direct feed links if that endpoint is not yet available. -->
+<style>
+:root{--navy:#142947;--navy2:#0d1b30;--gold:#c48a2c;--gold2:#e8c37a;--bg:#f6f8fb;--card:#fff;--ink:#1c2430;--muted:#5c6778;--line:#d5dce6;--line2:#c1c9d6;--shadow:0 8px 24px rgba(20,41,71,.08);--cat-State:#6b3d7a;--font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.45;-webkit-text-size-adjust:100%;max-width:100%;overflow-x:hidden}
+.vt{max-width:1120px;margin:0 auto;background:var(--bg);border:1px solid var(--line);border-radius:18px;overflow-x:hidden;padding-bottom:1.2rem}
+.vt-hero{background:var(--navy);color:#fff;text-align:center;padding:1.45rem 1rem 1.25rem;border-bottom:4px solid var(--gold);position:relative}
+.vt-hero:after{content:"";display:block;position:absolute;left:0;right:0;bottom:-4px;height:4px;background:linear-gradient(90deg,#9e1b1b 0 33%,#fff 33% 66%,#1a4f93 66% 100%);opacity:.85}
+.vt-title{margin:0;font-size:clamp(1.2rem,4vw,1.9rem);letter-spacing:-.02em;line-height:1.25;color:#fff;font-weight:700}
+.vt-sub{margin:.4rem 0 0;color:rgba(255,255,255,.84);font-size:.95rem}
+.vt-hero a{color:var(--gold2);text-underline-offset:2px}
+.vt-hero a:focus-visible,.vt-card a:focus-visible,.vt-feed:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.vt-status{margin:.55rem 1rem .35rem;font-size:.92rem;color:var(--muted)}
+.vt-sec{margin:0 1rem 1.2rem}
+.vt-mhead{margin:0 0 .65rem;padding:.4rem 0;border-bottom:2px solid var(--gold);color:var(--navy);font-size:1.12rem}
+.vt-grid{display:grid;grid-template-columns:1fr;gap:.75rem;align-items:stretch}
+.vt-card{border:1px solid var(--line);border-radius:12px;padding:.8rem .9rem;background:var(--card);box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+.vt-ctitle{margin:0;font-size:1.02rem;color:var(--navy);line-height:1.3}
+.vt-cdesc{margin:.28rem 0 0;color:var(--muted);font-size:.86rem}
+.vt-items{list-style:none;margin:.55rem 0 0;padding:0}
+.vt-items li{padding:.45rem 0;border-top:1px solid var(--line)}
+.vt-items li:first-child{border-top:0;padding-top:.15rem}
+.vt-items a{color:#1a4f93;font-weight:650;text-underline-offset:2px;word-break:break-word}
+.vt-meta{margin:.15rem 0 0;color:var(--muted);font-size:.86rem}
+.vt-desc{margin:.15rem 0 0;color:var(--ink);font-size:.9rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.vt-empty,.vt-wait,.vt-err{margin:.55rem 0 0;color:var(--muted);font-size:.95rem}
+.vt-err{color:#8a2b3b}
+.vt-feed{margin-top:auto;padding-top:.7rem;display:inline-block;color:var(--navy);font-weight:700;font-size:.9rem;text-underline-offset:2px}
+@media(min-width:768px){.vt-grid{grid-template-columns:1fr 1fr}.vt-sec,.vt-status{margin-left:1.15rem;margin-right:1.15rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="vt">
+  <header class="vt-hero">
+    <h1 class="vt-title">Austin: Texas Legislature</h1>
+    <p class="vt-sub">Live listings from <a href="https://capitol.texas.gov/" target="_blank" rel="noopener noreferrer">Texas Legislature Online</a> - upcoming meetings and calendars, bills filed today, and documents posted today.</p>
+  </header>
+  <p class="vt-status" id="vt-status">Loading the latest listings...</p>
+  <div id="vt-app"></div>
+</div>
+<script>
+var FEED="https://elliscountytexas.com/wp-json/ellis-county-events/v1/tlo-feeds";
+var CATALOG=[
+{type:"upcomingmeetingshouse",label:"Upcoming House Committee Meetings",section:"comingUp",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingmeetingshouse"},
+{type:"upcomingmeetingssenate",label:"Upcoming Senate Committee Meetings",section:"comingUp",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingmeetingssenate"},
+{type:"upcomingcalendarshouse",label:"Upcoming House Calendars",section:"comingUp",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingcalendarshouse"},
+{type:"upcomingcalendarssenate",label:"Upcoming Senate Calendars",section:"comingUp",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=upcomingcalendarssenate"},
+{type:"todaysfiledhouse",label:"Today's Bills Filed in House",section:"filedToday",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=todaysfiledhouse"},
+{type:"todaysfiledsenate",label:"Today's Bills Filed in Senate",section:"filedToday",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=todaysfiledsenate"},
+{type:"todaysbilltext",label:"Today's Bill Text",section:"todaysDocuments",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=todaysbilltext"},
+{type:"todaysbillanalyses",label:"Today's Bill Analyses",section:"todaysDocuments",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=todaysbillanalyses"},
+{type:"todaysfiscalnotes",label:"Today's Fiscal Notes",section:"todaysDocuments",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=todaysfiscalnotes"},
+{type:"todaysbillspassed",label:"Today's Passed Bills",section:"todaysDocuments",sourceUrl:"https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type=todaysbillspassed"}
+];
+var SECTIONS=[
+{id:"comingUp",title:"Coming Up"},
+{id:"filedToday",title:"Filed Today"},
+{id:"todaysDocuments",title:"Today's Documents"}
+];
+function escapeHtml(s){
+return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+function safeUrl(u){
+if(!u)return "";
+var s=String(u).trim();
+return /^https?:\/\//i.test(s)?s:"";
+}
+function emptyMessage(){
+try{
+var today=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+if(today<"2027-01-12")return "No new items today. The 90th Legislature convenes Jan 12, 2027.";
+}catch(e){}
+return "No new items today.";
+}
+function firstSentence(s){
+if(!s)return "";
+var t=String(s).trim();
+var m=t.match(/^[^.!?]+[.!?]/);
+return m?m[0]:t;
+}
+function formatDate(pub){
+if(!pub)return "";
+var d=new Date(pub);
+if(isNaN(d.getTime()))return String(pub);
+try{
+return new Intl.DateTimeFormat("en-US",{timeZone:"America/Chicago",month:"short",day:"numeric",year:"numeric"}).format(d);
+}catch(e){return String(pub)}
+}
+function setStatus(t){var el=document.getElementById("vt-status");if(el)el.textContent=t}
+function itemHTML(it){
+var title=escapeHtml(it.title||"Untitled");
+var href=safeUrl(it.link);
+var head=href?'<a href="'+escapeHtml(href)+'" target="_blank" rel="noopener noreferrer">'+title+"</a>":"<span>"+title+"</span>";
+var bits=[];
+if(it.creator)bits.push(escapeHtml(it.creator));
+var when=formatDate(it.pubDate);
+if(when)bits.push(escapeHtml(when));
+var meta=bits.length?'<div class="vt-meta">'+bits.join(" - ")+"</div>":"";
+var desc=it.description?'<div class="vt-desc">'+escapeHtml(it.description)+"</div>":"";
+return "<li>"+head+meta+desc+"</li>";
+}
+function cardHTML(feed, mode){
+var src=safeUrl(feed.sourceUrl);
+var view=src?'<a class="vt-feed" href="'+escapeHtml(src)+'" target="_blank" rel="noopener noreferrer">'+(mode==="error"?"View feed":"View full feed")+"</a>":"";
+var body="";
+if(mode==="loading"){
+body='<p class="vt-wait">Loading...</p>';
+}else if(mode==="error"){
+body='<p class="vt-err">This list could not be loaded.</p>';
+}else{
+var items=Array.isArray(feed.items)?feed.items.slice(0,10):[];
+if(!items.length){
+body='<p class="vt-empty">'+escapeHtml(emptyMessage())+"</p>";
+}else{
+body='<ul class="vt-items">'+items.map(itemHTML).join("")+"</ul>";
+}
+}
+var desc=mode==="ok"&&feed.description?'<p class="vt-cdesc">'+escapeHtml(firstSentence(feed.description))+"</p>":"";
+return '<article class="vt-card"><h3 class="vt-ctitle">'+escapeHtml(feed.label)+"</h3>"+desc+body+view+"</article>";
+}
+function render(map, mode){
+var html="";
+for(var s=0;s<SECTIONS.length;s++){
+var sec=SECTIONS[s];
+html+='<section class="vt-sec"><h2 class="vt-mhead">'+escapeHtml(sec.title)+'</h2><div class="vt-grid">';
+for(var i=0;i<CATALOG.length;i++){
+var cat=CATALOG[i];
+if(cat.section!==sec.id)continue;
+var feed=map[cat.type]||cat;
+var cardMode=mode;
+if(mode==="ok"&&feed.status==="error"&&!(feed.items&&feed.items.length))cardMode="error";
+html+=cardHTML(feed,cardMode);
+}
+html+="</div></section>";
+}
+document.getElementById("vt-app").innerHTML=html;
+}
+render({},"loading");
+if(FEED){
+fetch(FEED+"?cb="+Math.floor(Date.now()/900000),{credentials:"omit"}).then(function(res){
+if(!res.ok){var err=new Error("http");err.status=res.status;throw err}
+return res.json();
+}).then(function(data){
+var map={};
+if(data&&Array.isArray(data.feeds)){
+data.feeds.forEach(function(f){if(f&&f.type)map[f.type]=f});
+}
+render(map,"ok");
+setStatus("Updated from Texas Legislature Online.");
+}).catch(function(err){
+render({},"error");
+if(err&&err.status===404){
+setStatus("These listings could not be loaded yet. Use View feed on each card to open the source on capitol.texas.gov.");
+}else{
+setStatus("These listings could not be loaded. Use View feed on each card to open the source on capitol.texas.gov.");
+}
+});
+}else{
+render({},"error");
+setStatus("These listings could not be loaded. Use View feed on each card to open the source on capitol.texas.gov.");
+}
+</script>
+</body>
+</html>
