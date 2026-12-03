@@ -21,7 +21,7 @@ for p in sorted(glob.glob(ROOT+"/data/bills/20??-??-??.json")):
             m=re.match(r"([A-Z]+)\s*(\d+)",it["title"])
             if not m: continue
             s=re.search(r"/tlodocs/(\w+)/",it["link"])
-            add({"id":f"{m[1]} {m[2]}","chamber":chamber,"caption":it["description"],"author":it["creator"],"filed":d["date"],"link":it["link"],"session":s[1] if s else "","status":re.sub(r"^[A-Z]+\s*\d+\s*","",it["title"]),"source":"rss"})
+            add({"id":f"{m[1]} {m[2]}","chamber":chamber,"caption":it["description"],"author":it["creator"],"filed":d["date"],"link":it["link"],"session":s[1] if s else "90R","status":re.sub(r"^[A-Z]+\s*\d+\s*","",it["title"]),"source":"rss"})
 for p in sorted(glob.glob(ROOT+"/data/filed/20??-??-??.json")):
     for b in json.load(open(p))["bills"]: add(b)
 for p in sorted(glob.glob(ROOT+"/data/bills/backfill-*.json")):
