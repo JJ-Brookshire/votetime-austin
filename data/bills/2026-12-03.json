@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "fetchedAt": "2026-12-03T14:21:08-06:00",
+ "fetchedAt": "2026-12-03T19:37:27-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/3/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
@@ -27,6 +27,41 @@
      "creator": "Martinez Fischer"
     },
     {
+     "title": "HB 1369 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01369I.htm",
+     "pubDate": "",
+     "description": "Relating to the program categories in the unified transportation program.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1370 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01370I.htm",
+     "pubDate": "",
+     "description": "Relating to certain reimbursements and discounts allowed for the collection and payment of sales and use taxes.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1371 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01371I.htm",
+     "pubDate": "",
+     "description": "Relating to the implementation of a statewide homeless data sharing network to share real-time data on homelessness.",
+     "creator": "Walle"
+    },
+    {
+     "title": "HB 1372 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01372I.htm",
+     "pubDate": "",
+     "description": "Relating to the response by a water or sewer utility to a billing inquiry from a customer who receives retail water or sewer utility service.",
+     "creator": "Walle"
+    },
+    {
+     "title": "HB 1373 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01373I.htm",
+     "pubDate": "",
+     "description": "Relating to the licensing and regulation of anesthesiologist assistants; requiring an occupational license; providing an administrative penalty; authorizing fees.",
+     "creator": "Sethi"
+    },
+    {
      "title": "HCR 22 Introduced",
      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HC00022I.htm",
      "pubDate": "",
@@ -47,56 +82,56 @@
     },
     {
      "title": "SB 478 Introduced",
-     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00478I.htm",
      "pubDate": "",
      "description": "Relating to repealing criminal penalties associated with toll violations.",
      "creator": "Rehmet"
     },
     {
      "title": "SB 479 Introduced",
-     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00479I.htm",
      "pubDate": "",
      "description": "Relating to expedited driver's license office appointments for active duty members of the United States armed forces.",
      "creator": "Rehmet"
     },
     {
      "title": "SB 480 Introduced",
-     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00480I.htm",
      "pubDate": "",
      "description": "Relating to the establishment of a paid parental leave program administered by the Texas Workforce Commission; imposing an employer contribution.",
      "creator": "Rehmet"
     },
     {
      "title": "SB 481 Introduced",
-     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00481I.htm",
      "pubDate": "",
      "description": "Relating to health care provider use of artificial intelligence systems for health care service billing.",
      "creator": "Rehmet"
     },
     {
      "title": "SB 482 Introduced",
-     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00482I.htm",
      "pubDate": "",
      "description": "Relating to the costs of providing a conservator to oversee the operations of a school district and compensation for a superintendent appointed by the commissioner of education to a school district governed by a board of managers.",
      "creator": "Rehmet"
     },
     {
      "title": "SB 483 Introduced",
-     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00483I.htm",
      "pubDate": "",
      "description": "Relating to the notice period required for the termination or renewal of a manufactured home tenancy.",
      "creator": "Rehmet"
     },
     {
      "title": "SB 484 Introduced",
-     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00484I.htm",
      "pubDate": "",
      "description": "Relating to the basic allotment under the Foundation School Program, including an adjustment in that amount to reflect inflation.",
      "creator": "Rehmet"
     },
     {
      "title": "SB 485 Introduced",
-     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00485I.htm",
      "pubDate": "",
      "description": "Relating to the use of artificial intelligence systems by residential property and personal automobile insurers.",
      "creator": "Rehmet"
@@ -139,6 +174,20 @@
      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01350I.htm",
      "pubDate": "",
      "description": "Relating to quality standards for the sale of aggregates and concrete.",
+     "creator": "Sethi"
+    },
+    {
+     "title": "HB 1351 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01351I.htm",
+     "pubDate": "",
+     "description": "Relating to providing a one-time supplemental payment and a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of Texas.",
+     "creator": "Sethi"
+    },
+    {
+     "title": "HB 1352 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01352I.htm",
+     "pubDate": "",
+     "description": "Relating to providing a one-time supplemental payment and a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of Texas.",
      "creator": "Sethi"
     },
     {
@@ -247,6 +296,41 @@
      "creator": "Martinez Fischer"
     },
     {
+     "title": "HB 1369 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01369I.htm",
+     "pubDate": "",
+     "description": "Relating to the program categories in the unified transportation program.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1370 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01370I.htm",
+     "pubDate": "",
+     "description": "Relating to certain reimbursements and discounts allowed for the collection and payment of sales and use taxes.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1371 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01371I.htm",
+     "pubDate": "",
+     "description": "Relating to the implementation of a statewide homeless data sharing network to share real-time data on homelessness.",
+     "creator": "Walle"
+    },
+    {
+     "title": "HB 1372 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01372I.htm",
+     "pubDate": "",
+     "description": "Relating to the response by a water or sewer utility to a billing inquiry from a customer who receives retail water or sewer utility service.",
+     "creator": "Walle"
+    },
+    {
+     "title": "HB 1373 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01373I.htm",
+     "pubDate": "",
+     "description": "Relating to the licensing and regulation of anesthesiologist assistants; requiring an occupational license; providing an administrative penalty; authorizing fees.",
+     "creator": "Sethi"
+    },
+    {
      "title": "HCR 22 Introduced",
      "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HC00022I.htm",
      "pubDate": "",
@@ -259,6 +343,62 @@
      "pubDate": "",
      "description": "Relating to the continuation of the water quality protection area pilot program.",
      "creator": "Flores"
+    },
+    {
+     "title": "SB 478 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00478I.htm",
+     "pubDate": "",
+     "description": "Relating to repealing criminal penalties associated with toll violations.",
+     "creator": "Rehmet"
+    },
+    {
+     "title": "SB 479 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00479I.htm",
+     "pubDate": "",
+     "description": "Relating to expedited driver's license office appointments for active duty members of the United States armed forces.",
+     "creator": "Rehmet"
+    },
+    {
+     "title": "SB 480 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00480I.htm",
+     "pubDate": "",
+     "description": "Relating to the establishment of a paid parental leave program administered by the Texas Workforce Commission; imposing an employer contribution.",
+     "creator": "Rehmet"
+    },
+    {
+     "title": "SB 481 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00481I.htm",
+     "pubDate": "",
+     "description": "Relating to health care provider use of artificial intelligence systems for health care service billing.",
+     "creator": "Rehmet"
+    },
+    {
+     "title": "SB 482 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00482I.htm",
+     "pubDate": "",
+     "description": "Relating to the costs of providing a conservator to oversee the operations of a school district and compensation for a superintendent appointed by the commissioner of education to a school district governed by a board of managers.",
+     "creator": "Rehmet"
+    },
+    {
+     "title": "SB 483 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00483I.htm",
+     "pubDate": "",
+     "description": "Relating to the notice period required for the termination or renewal of a manufactured home tenancy.",
+     "creator": "Rehmet"
+    },
+    {
+     "title": "SB 484 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00484I.htm",
+     "pubDate": "",
+     "description": "Relating to the basic allotment under the Foundation School Program, including an adjustment in that amount to reflect inflation.",
+     "creator": "Rehmet"
+    },
+    {
+     "title": "SB 485 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00485I.htm",
+     "pubDate": "",
+     "description": "Relating to the use of artificial intelligence systems by residential property and personal automobile insurers.",
+     "creator": "Rehmet"
     }
    ]
   },
