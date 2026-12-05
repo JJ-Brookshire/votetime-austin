@@ -1,16 +1,114 @@
 {
  "date": "2026-12-04",
- "fetchedAt": "2026-12-04T00:27:35-06:00",
+ "fetchedAt": "2026-12-04T18:26:39-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/4/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "HB 1374 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01374I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to prohibiting the use of credit scoring in certain lines of personal insurance.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1375 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01375I.htm",
+     "pubDate": "",
+     "description": "Relating to the disciplinary investigation of fire fighters and police officers employed by certain municipalities.",
+     "creator": "Little"
+    },
+    {
+     "title": "HB 1376 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01376I.htm",
+     "pubDate": "",
+     "description": "Relating to the regulation and retail sale of raw milk and raw milk products; authorizing fees.",
+     "creator": "Money"
+    },
+    {
+     "title": "HB 1377 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01377I.htm",
+     "pubDate": "",
+     "description": "Relating to the delegation of purchasing functions regarding certain equipment to the Texas Department of Transportation.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1378 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01378I.htm",
+     "pubDate": "",
+     "description": "Relating to license plates and license plate windshield insignia issued for and displayed on a vehicle; authorizing a fee; creating a criminal offense.",
+     "creator": "Metcalf"
+    },
+    {
+     "title": "HB 1379 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01379I.htm",
+     "pubDate": "",
+     "description": "Relating to a study by the Texas Department of Transportation on county road administration systems in this state and county roads located in counties bordering the United Mexican States.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1380 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01380I.htm",
+     "pubDate": "",
+     "description": "Relating to the authority of a local toll project entity to regulate signs located outside of a toll road right-of-way.",
+     "creator": "Curry"
+    },
+    {
+     "title": "HB 1381 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01381I.htm",
+     "pubDate": "",
+     "description": "Relating to a landlord's duty to provide and maintain a functioning air conditioning system or unit in an apartment.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1382 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01382I.htm",
+     "pubDate": "",
+     "description": "Relating to certain pretrial hearings for defendants charged with certain controlled substance offenses and the expunction of all records and files related to arrests for certain controlled substance offenses.",
+     "creator": "Jones, Jolanda"
+    },
+    {
+     "title": "HB 1383 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01383I.htm",
+     "pubDate": "",
+     "description": "Relating to the failure to pay child support by certain biological fathers; creating a criminal offense.",
+     "creator": "Jones, Jolanda"
+    },
+    {
+     "title": "HB 1384 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01384I.htm",
+     "pubDate": "",
+     "description": "Relating to the required disclosure of a third-party litigation funding agreement in an action against an insurer or health maintenance organization.",
+     "creator": "Barry"
+    },
+    {
+     "title": "HB 1385 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01385I.htm",
+     "pubDate": "",
+     "description": "Relating to health benefit plan coverage of fertility preservation services provided to an individual receiving certain treatments for endometriosis.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1386 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01386I.htm",
+     "pubDate": "",
+     "description": "Relating to the authority of a county to restrict sex offenders from child safety zones in the unincorporated area of the county; creating a criminal offense.",
+     "creator": "Kerwin"
+    },
+    {
+     "title": "HR 32 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00032I.htm",
+     "pubDate": "",
+     "description": "Recognizing October 10, 2027, as Pastor Appreciation Day.",
+     "creator": "Schoolcraft"
+    },
+    {
+     "title": "HR 33 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00033I.htm",
+     "pubDate": "",
+     "description": "Commemorating the 100th anniversary of Texas Southern University.",
+     "creator": "Jones, Jolanda"
     }
    ]
   },
@@ -18,11 +116,18 @@
    "channelDescription": "Bills filed on 12/4/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "SB 486 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00486I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to the authority of a county constable to apply for a grant to defray the cost of implementing a body worn camera program and to equip peace officers in the constable's office with body worn cameras.",
+     "creator": "Hinojosa, Juan \"Chuy\""
+    },
+    {
+     "title": "SB 487 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00487I.htm",
+     "pubDate": "",
+     "description": "Relating to the participation of the School of Podiatric Medicine at The University of Texas Rio Grande Valley in the Joint Admission Medical Program.",
+     "creator": "Hinojosa, Juan \"Chuy\""
     }
    ]
   },
@@ -30,11 +135,151 @@
    "channelDescription": "Bill text published on 12/4/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
    "items": [
     {
-     "title": "No bill text has been published today.",
-     "link": "",
+     "title": "HB 1344 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01344I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to the continued ad valorem tax exemption of certain multifamily residential developments owned or controlled by housing finance corporations.",
+     "creator": "Curry"
+    },
+    {
+     "title": "HB 1364 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01364I.htm",
+     "pubDate": "",
+     "description": "Relating to the Texas Redistricting Commission.",
+     "creator": "Sethi"
+    },
+    {
+     "title": "HB 1373 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01373I.htm",
+     "pubDate": "",
+     "description": "Relating to the licensing and regulation of anesthesiologist assistants; requiring an occupational license; providing an administrative penalty; authorizing fees.",
+     "creator": "Sethi"
+    },
+    {
+     "title": "HB 1374 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01374I.htm",
+     "pubDate": "",
+     "description": "Relating to prohibiting the use of credit scoring in certain lines of personal insurance.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1375 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01375I.htm",
+     "pubDate": "",
+     "description": "Relating to the disciplinary investigation of fire fighters and police officers employed by certain municipalities.",
+     "creator": "Little"
+    },
+    {
+     "title": "HB 1376 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01376I.htm",
+     "pubDate": "",
+     "description": "Relating to the regulation and retail sale of raw milk and raw milk products; authorizing fees.",
+     "creator": "Money"
+    },
+    {
+     "title": "HB 1377 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01377I.htm",
+     "pubDate": "",
+     "description": "Relating to the delegation of purchasing functions regarding certain equipment to the Texas Department of Transportation.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1378 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01378I.htm",
+     "pubDate": "",
+     "description": "Relating to license plates and license plate windshield insignia issued for and displayed on a vehicle; authorizing a fee; creating a criminal offense.",
+     "creator": "Metcalf"
+    },
+    {
+     "title": "HB 1379 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01379I.htm",
+     "pubDate": "",
+     "description": "Relating to a study by the Texas Department of Transportation on county road administration systems in this state and county roads located in counties bordering the United Mexican States.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1380 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01380I.htm",
+     "pubDate": "",
+     "description": "Relating to the authority of a local toll project entity to regulate signs located outside of a toll road right-of-way.",
+     "creator": "Curry"
+    },
+    {
+     "title": "HB 1381 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01381I.htm",
+     "pubDate": "",
+     "description": "Relating to a landlord's duty to provide and maintain a functioning air conditioning system or unit in an apartment.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1382 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01382I.htm",
+     "pubDate": "",
+     "description": "Relating to certain pretrial hearings for defendants charged with certain controlled substance offenses and the expunction of all records and files related to arrests for certain controlled substance offenses.",
+     "creator": "Jones, Jolanda"
+    },
+    {
+     "title": "HB 1383 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01383I.htm",
+     "pubDate": "",
+     "description": "Relating to the failure to pay child support by certain biological fathers; creating a criminal offense.",
+     "creator": "Jones, Jolanda"
+    },
+    {
+     "title": "HB 1384 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01384I.htm",
+     "pubDate": "",
+     "description": "Relating to the required disclosure of a third-party litigation funding agreement in an action against an insurer or health maintenance organization.",
+     "creator": "Barry"
+    },
+    {
+     "title": "HB 1385 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01385I.htm",
+     "pubDate": "",
+     "description": "Relating to health benefit plan coverage of fertility preservation services provided to an individual receiving certain treatments for endometriosis.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1386 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01386I.htm",
+     "pubDate": "",
+     "description": "Relating to the authority of a county to restrict sex offenders from child safety zones in the unincorporated area of the county; creating a criminal offense.",
+     "creator": "Kerwin"
+    },
+    {
+     "title": "HJR 83 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00083I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment establishing the Texas Redistricting Commission to redistrict the Texas Legislature, Texas congressional districts, and State Board of Education districts and revising procedures for redistricting.",
+     "creator": "Sethi"
+    },
+    {
+     "title": "HR 32 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00032I.htm",
+     "pubDate": "",
+     "description": "Recognizing October 10, 2027, as Pastor Appreciation Day.",
+     "creator": "Schoolcraft"
+    },
+    {
+     "title": "HR 33 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00033I.htm",
+     "pubDate": "",
+     "description": "Commemorating the 100th anniversary of Texas Southern University.",
+     "creator": "Jones, Jolanda"
+    },
+    {
+     "title": "SB 486 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00486I.htm",
+     "pubDate": "",
+     "description": "Relating to the authority of a county constable to apply for a grant to defray the cost of implementing a body worn camera program and to equip peace officers in the constable's office with body worn cameras.",
+     "creator": "Hinojosa, Juan \"Chuy\""
+    },
+    {
+     "title": "SB 487 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00487I.htm",
+     "pubDate": "",
+     "description": "Relating to the participation of the School of Podiatric Medicine at The University of Texas Rio Grande Valley in the Joint Admission Medical Program.",
+     "creator": "Hinojosa, Juan \"Chuy\""
     }
    ]
   },
