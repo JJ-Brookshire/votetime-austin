@@ -1,0 +1,126 @@
+{
+ "date": "2026-12-05",
+ "fetchedAt": "2026-12-05T00:20:37-06:00",
+ "feeds": {
+  "todaysfiledhouse": {
+   "channelDescription": "Bills filed on 12/5/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
+   "items": [
+    {
+     "title": "No bills have been filed today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysfiledsenate": {
+   "channelDescription": "Bills filed on 12/5/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
+   "items": [
+    {
+     "title": "No bills have been filed today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysbilltext": {
+   "channelDescription": "Bill text published on 12/5/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
+   "items": [
+    {
+     "title": "No bill text has been published today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysbillanalyses": {
+   "channelDescription": "Bill analyses text published on 12/5/2026. An appearance of a bill analysis on this list is due to a new bill analysis being posted, introduction of a new version, or modifications to the format of an existing version.",
+   "items": [
+    {
+     "title": "No bill analyses have been published today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysfiscalnotes": {
+   "channelDescription": "Fiscal notes published on 12/5/2026. An appearance of a fiscal note on this list is due to a new fiscal note being posted, introduction of a new version, or modifications to the format of an existing version.",
+   "items": [
+    {
+     "title": "No fiscal notes have been published today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysbillspassed": {
+   "channelDescription": "Today's Passed Bills",
+   "items": [
+    {
+     "title": "No bills have been passed today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingmeetingshouse": {
+   "channelDescription": "House Committee Meetings for Upcoming Dates",
+   "items": [
+    {
+     "title": "No committee meetings scheduled.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingmeetingssenate": {
+   "channelDescription": "Senate Committee Meetings for Upcoming Dates",
+   "items": [
+    {
+     "title": "No committee meetings scheduled.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingcalendarshouse": {
+   "channelDescription": "House Calendars for Upcoming Dates",
+   "items": [
+    {
+     "title": "No calendars are available.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingcalendarssenate": {
+   "channelDescription": "Senate Calendars for Upcoming Dates",
+   "items": [
+    {
+     "title": "No calendars are available.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  }
+ }
+}
