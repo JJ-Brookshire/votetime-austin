@@ -1,16 +1,135 @@
 {
  "date": "2026-12-08",
- "fetchedAt": "2026-12-08T00:24:41-06:00",
+ "fetchedAt": "2026-12-08T18:28:39-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/8/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "HB 1402 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01402I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to a requirement that the Texas Department of Motor Vehicles establish a standard of uniform cargo liability for motor carriers transporting household goods.",
+     "creator": "Martinez"
+    },
+    {
+     "title": "HB 1403 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01403I.htm",
+     "pubDate": "",
+     "description": "Relating to prohibiting certain individuals from entering firearm retail establishments; creating a criminal offense.",
+     "creator": "Virdell"
+    },
+    {
+     "title": "HB 1404 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01404I.htm",
+     "pubDate": "",
+     "description": "Relating to the licensing of facilities providing care to children based on the immigration status of the child or the child's parent and the suspension of laws relating to the licensing of residential child-care facilities.",
+     "creator": "Garcia, Linda"
+    },
+    {
+     "title": "HB 1405 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01405I.htm",
+     "pubDate": "",
+     "description": "Relating to increasing the criminal penalty for the offense of practicing chiropractic without a license.",
+     "creator": "Isaac"
+    },
+    {
+     "title": "HB 1406 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01406I.htm",
+     "pubDate": "",
+     "description": "Relating to a manufacturer's disclosure of cosmetic ingredients; authorizing an administrative penalty.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1407 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01407I.htm",
+     "pubDate": "",
+     "description": "Relating to a grant program for weather-related loss prevention measures for certain residential property.",
+     "creator": "Oliverson"
+    },
+    {
+     "title": "HB 1408 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01408I.htm",
+     "pubDate": "",
+     "description": "Relating to a limitation on increases in the appraised value of real property for ad valorem tax purposes.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1409 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01409I.htm",
+     "pubDate": "",
+     "description": "Relating to statutory construction, including restrictions on the use of certain aids to construction.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1410 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01410I.htm",
+     "pubDate": "",
+     "description": "Relating to the seizure and impoundment of a dangerous or aggressive dog in the municipality's extraterritorial jurisdiction.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1411 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01411I.htm",
+     "pubDate": "",
+     "description": "Relating to the licensing, regulation, and practice of legal paraprofessionals; requiring an occupational license; imposing fees.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1412 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01412I.htm",
+     "pubDate": "",
+     "description": "Relating to a grant program for living expenses for certain students enrolled at public institutions of higher education.",
+     "creator": "Simmons"
+    },
+    {
+     "title": "HB 1413 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01413I.htm",
+     "pubDate": "",
+     "description": "Relating to authorization for a county or municipality to establish a local minimum wage.",
+     "creator": "Simmons"
+    },
+    {
+     "title": "HB 1414 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01414I.htm",
+     "pubDate": "",
+     "description": "Relating to the requirement and study of group health benefit plan coverage for serious emotional disturbance of a child.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1415 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01415I.htm",
+     "pubDate": "",
+     "description": "Relating to the licensing, regulation, and practice of legal paraprofessionals; requiring an occupational license; imposing fees.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1416 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01416I.htm",
+     "pubDate": "",
+     "description": "Relating to the delivery of notice and information in connection with an application for court-ordered mental health services.",
+     "creator": "Metcalf"
+    },
+    {
+     "title": "HB 1417 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01417I.htm",
+     "pubDate": "",
+     "description": "Relating to notice of a meeting held under the open meetings law.",
+     "creator": "Gerdes"
+    },
+    {
+     "title": "HB 1418 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01418I.htm",
+     "pubDate": "",
+     "description": "Relating to the posting of and information included in the proposed budget of certain governmental entities.",
+     "creator": "Gerdes"
+    },
+    {
+     "title": "HJR 86 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00086I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property for ad valorem tax purposes.",
+     "creator": "Vasut"
     }
    ]
   },
@@ -30,11 +149,130 @@
    "channelDescription": "Bill text published on 12/8/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
    "items": [
     {
-     "title": "No bill text has been published today.",
-     "link": "",
+     "title": "HB 1402 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01402I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to a requirement that the Texas Department of Motor Vehicles establish a standard of uniform cargo liability for motor carriers transporting household goods.",
+     "creator": "Martinez"
+    },
+    {
+     "title": "HB 1403 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01403I.htm",
+     "pubDate": "",
+     "description": "Relating to prohibiting certain individuals from entering firearm retail establishments; creating a criminal offense.",
+     "creator": "Virdell"
+    },
+    {
+     "title": "HB 1404 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01404I.htm",
+     "pubDate": "",
+     "description": "Relating to the licensing of facilities providing care to children based on the immigration status of the child or the child's parent and the suspension of laws relating to the licensing of residential child-care facilities.",
+     "creator": "Garcia, Linda"
+    },
+    {
+     "title": "HB 1405 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01405I.htm",
+     "pubDate": "",
+     "description": "Relating to increasing the criminal penalty for the offense of practicing chiropractic without a license.",
+     "creator": "Isaac"
+    },
+    {
+     "title": "HB 1406 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01406I.htm",
+     "pubDate": "",
+     "description": "Relating to a manufacturer's disclosure of cosmetic ingredients; authorizing an administrative penalty.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1407 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01407I.htm",
+     "pubDate": "",
+     "description": "Relating to a grant program for weather-related loss prevention measures for certain residential property.",
+     "creator": "Oliverson"
+    },
+    {
+     "title": "HB 1408 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01408I.htm",
+     "pubDate": "",
+     "description": "Relating to a limitation on increases in the appraised value of real property for ad valorem tax purposes.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1409 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01409I.htm",
+     "pubDate": "",
+     "description": "Relating to statutory construction, including restrictions on the use of certain aids to construction.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1410 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01410I.htm",
+     "pubDate": "",
+     "description": "Relating to the seizure and impoundment of a dangerous or aggressive dog in the municipality's extraterritorial jurisdiction.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1411 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01411I.htm",
+     "pubDate": "",
+     "description": "Relating to the licensing, regulation, and practice of legal paraprofessionals; requiring an occupational license; imposing fees.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1412 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01412I.htm",
+     "pubDate": "",
+     "description": "Relating to a grant program for living expenses for certain students enrolled at public institutions of higher education.",
+     "creator": "Simmons"
+    },
+    {
+     "title": "HB 1413 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01413I.htm",
+     "pubDate": "",
+     "description": "Relating to authorization for a county or municipality to establish a local minimum wage.",
+     "creator": "Simmons"
+    },
+    {
+     "title": "HB 1414 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01414I.htm",
+     "pubDate": "",
+     "description": "Relating to the requirement and study of group health benefit plan coverage for serious emotional disturbance of a child.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1415 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01415I.htm",
+     "pubDate": "",
+     "description": "Relating to the licensing, regulation, and practice of legal paraprofessionals; requiring an occupational license; imposing fees.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1416 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01416I.htm",
+     "pubDate": "",
+     "description": "Relating to the delivery of notice and information in connection with an application for court-ordered mental health services.",
+     "creator": "Metcalf"
+    },
+    {
+     "title": "HB 1417 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01417I.htm",
+     "pubDate": "",
+     "description": "Relating to notice of a meeting held under the open meetings law.",
+     "creator": "Gerdes"
+    },
+    {
+     "title": "HB 1418 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01418I.htm",
+     "pubDate": "",
+     "description": "Relating to the posting of and information included in the proposed budget of certain governmental entities.",
+     "creator": "Gerdes"
+    },
+    {
+     "title": "HJR 86 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00086I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property for ad valorem tax purposes.",
+     "creator": "Vasut"
     }
    ]
   },
