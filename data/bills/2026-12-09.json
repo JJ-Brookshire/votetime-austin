@@ -1,16 +1,121 @@
 {
  "date": "2026-12-09",
- "fetchedAt": "2026-12-09T01:06:42-06:00",
+ "fetchedAt": "2026-12-09T18:36:53-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/9/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "HB 1419 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01419I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to the application for funding for certain workforce development programs.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1420 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01420I.htm",
+     "pubDate": "",
+     "description": "Relating to tuition and fee exemptions at public institutions of higher education for certain peace officers.",
+     "creator": "Alders"
+    },
+    {
+     "title": "HB 1421 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01421I.htm",
+     "pubDate": "",
+     "description": "Relating to the area in which information must be exchanged by law enforcement agencies regarding missing children and missing persons.",
+     "creator": "Alders"
+    },
+    {
+     "title": "HB 1422 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01422I.htm",
+     "pubDate": "",
+     "description": "Relating to eligibility for the exemption from ad valorem taxation of the residence homestead of the surviving spouse of certain first responders.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1423 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01423I.htm",
+     "pubDate": "",
+     "description": "Relating to the use of federal crime gun intelligence resources by law enforcement agencies.",
+     "creator": "Louderback"
+    },
+    {
+     "title": "HB 1424 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01424I.htm",
+     "pubDate": "",
+     "description": "Relating to a study by the comptroller of public accounts on the establishment by this state of a state bank.",
+     "creator": "Ezeonu"
+    },
+    {
+     "title": "HB 1425 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01425I.htm",
+     "pubDate": "",
+     "description": "Relating to accountability interventions for certain school districts with low-performing campuses.",
+     "creator": "Simmons"
+    },
+    {
+     "title": "HB 1426 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01426I.htm",
+     "pubDate": "",
+     "description": "Relating to a subpoena to compel the attendance of certain peace officers who are witnesses in a misdemeanor case punishable by fine only.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1427 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01427I.htm",
+     "pubDate": "",
+     "description": "Relating to the requirements for hearings and meetings conducted by the University Interscholastic League.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1428 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01428I.htm",
+     "pubDate": "",
+     "description": "Relating to the functions and duties of the University Interscholastic League.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1429 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01429I.htm",
+     "pubDate": "",
+     "description": "Relating to the administration of the University Interscholastic League.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1430 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01430I.htm",
+     "pubDate": "",
+     "description": "Relating to the right to assistive reproductive technology treatments and procedures, including in vitro fertilization.",
+     "creator": "Ordaz"
+    },
+    {
+     "title": "HB 1431 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01431I.htm",
+     "pubDate": "",
+     "description": "Relating to exceptions to and the repeal of certain laws prohibiting abortion.",
+     "creator": "Howard"
+    },
+    {
+     "title": "HB 1432 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01432I.htm",
+     "pubDate": "",
+     "description": "Relating to jury instructions regarding parole eligibility and the release on parole of certain inmates convicted of an offense committed when younger than 18 years of age; changing parole eligibility.",
+     "creator": "Jones, Venton"
+    },
+    {
+     "title": "HB 1433 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01433I.htm",
+     "pubDate": "",
+     "description": "Relating to the applicability of prohibitions on municipal or county regulations on the rental or leasing of housing accommodations.",
+     "creator": "Smith"
+    },
+    {
+     "title": "HJR 87 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00087I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of the amount of the market value of residential real property that arises from the installation in the property of certain energy efficiency-related improvements.",
+     "creator": "Gervin-Hawkins"
     }
    ]
   },
@@ -18,11 +123,179 @@
    "channelDescription": "Bills filed on 12/9/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "SB 489 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00489I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to a fee charged by the Texas Department of Licensing and Regulation on each commercial transaction for electric vehicle charging and the deposit of that money to the state highway fund; authorizing a fee.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 490 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00490I.htm",
+     "pubDate": "",
+     "description": "Relating to a required warning notice in an advertisement or promotion for a vaccine; imposing a civil penalty.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 491 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00491I.htm",
+     "pubDate": "",
+     "description": "Relating to limitations on a private capital firm or sovereign wealth fund agreement with a public institution of higher education's intercollegiate athletics program and the certification and disclosure of the agreements by the institution's governing board.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 492 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00492I.htm",
+     "pubDate": "",
+     "description": "Relating to designating English as the official language of this state.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 493 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00493I.htm",
+     "pubDate": "",
+     "description": "Relating to fees imposed at the time of registration of a vehicle and deposited to the credit of the clean air account or the general revenue fund.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 494 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00494I.htm",
+     "pubDate": "",
+     "description": "Relating to orders providing for the conservatorship of or possession of and access to a child by the child's parents.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 495 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00495I.htm",
+     "pubDate": "",
+     "description": "Relating to requiring certain state contractors, political subdivisions of this state, and private employers to participate in the federal electronic verification of employment authorization program, or E-verify, and authorizing the suspension or revocation of certain licenses held by private employers for certain conduct in relation to the employment of persons not lawfully present.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 496 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00496I.htm",
+     "pubDate": "",
+     "description": "Relating to reporting by school districts regarding special education legal proceedings in which a certain amount of legal fees has been incurred by the district.",
+     "creator": "Hall | Hagenbuch"
+    },
+    {
+     "title": "SB 497 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00497I.htm",
+     "pubDate": "",
+     "description": "Relating to the carrying of concealed handguns by handgun license holders on the campus of a school district or open-enrollment charter school.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 498 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00498I.htm",
+     "pubDate": "",
+     "description": "Relating to the provision of certain benefits and services to persons not lawfully present in the United States.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 499 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00499I.htm",
+     "pubDate": "",
+     "description": "Relating to the notice and petition for the creation of a municipal utility district in certain counties.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 500 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00500I.htm",
+     "pubDate": "",
+     "description": "Relating to civil liability arising out of justified uses of or threats to use force or deadly force.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 501 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00501I.htm",
+     "pubDate": "",
+     "description": "Relating to studies or surveys on children's sexual behavior conducted at or by a public primary or secondary school, a public institution of higher education, a prescription drug manufacturer, a research entity, or another person; creating criminal offenses; imposing civil penalties.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 502 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00502I.htm",
+     "pubDate": "",
+     "description": "Relating to the regulation of chronic wasting disease and the establishment of a pilot program to breed deer resistant to chronic wasting disease.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 503 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to complaint information and to rulemaking and disciplinary procedures of the Texas Medical Board.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 504 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00504I.htm",
+     "pubDate": "",
+     "description": "Relating to the establishment of a procedure under which a person may obtain and maintain a lifetime license designation for the person's license to carry a handgun; providing for a fee.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 505 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00505I.htm",
+     "pubDate": "",
+     "description": "Relating to judicial instruction on the parent-child relationship.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 506 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00506I.htm",
+     "pubDate": "",
+     "description": "Relating to the adoption and voidability of certain rules proposed by a state agency.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 507 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00507I.htm",
+     "pubDate": "",
+     "description": "Relating to the right of a member of the public to address a governmental body at an open meeting of the body.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 508 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00508I.htm",
+     "pubDate": "",
+     "description": "Relating to increasing the penalty for the criminal offense of keeping a gambling place.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 509 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00509I.htm",
+     "pubDate": "",
+     "description": "Relating to prohibiting the Texas Medical Board from regulating certain physician advertising.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 510 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00510I.htm",
+     "pubDate": "",
+     "description": "Relating to the ownership of breeder deer in this state.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 511 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00511I.htm",
+     "pubDate": "",
+     "description": "Relating to a prohibition on financial incentives offered by this state and its political subdivisions with respect to certain renewable energy facilities.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 512 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00512I.htm",
+     "pubDate": "",
+     "description": "Relating to information requested from the Texas Medical Board by a member, committee, or agency of the legislature.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SCR 3 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SC00003I.htm",
+     "pubDate": "",
+     "description": "Reaffirming commitment to the authority of the United States and Texas Constitutions and duly enacted civil law.",
+     "creator": "Hall"
     }
    ]
   },
@@ -30,11 +303,284 @@
    "channelDescription": "Bill text published on 12/9/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
    "items": [
     {
-     "title": "No bill text has been published today.",
-     "link": "",
+     "title": "HB 1419 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01419I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to the application for funding for certain workforce development programs.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1420 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01420I.htm",
+     "pubDate": "",
+     "description": "Relating to tuition and fee exemptions at public institutions of higher education for certain peace officers.",
+     "creator": "Alders"
+    },
+    {
+     "title": "HB 1421 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01421I.htm",
+     "pubDate": "",
+     "description": "Relating to the area in which information must be exchanged by law enforcement agencies regarding missing children and missing persons.",
+     "creator": "Alders"
+    },
+    {
+     "title": "HB 1422 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01422I.htm",
+     "pubDate": "",
+     "description": "Relating to eligibility for the exemption from ad valorem taxation of the residence homestead of the surviving spouse of certain first responders.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1423 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01423I.htm",
+     "pubDate": "",
+     "description": "Relating to the use of federal crime gun intelligence resources by law enforcement agencies.",
+     "creator": "Louderback"
+    },
+    {
+     "title": "HB 1424 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01424I.htm",
+     "pubDate": "",
+     "description": "Relating to a study by the comptroller of public accounts on the establishment by this state of a state bank.",
+     "creator": "Ezeonu"
+    },
+    {
+     "title": "HB 1425 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01425I.htm",
+     "pubDate": "",
+     "description": "Relating to accountability interventions for certain school districts with low-performing campuses.",
+     "creator": "Simmons"
+    },
+    {
+     "title": "HB 1426 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01426I.htm",
+     "pubDate": "",
+     "description": "Relating to a subpoena to compel the attendance of certain peace officers who are witnesses in a misdemeanor case punishable by fine only.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1427 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01427I.htm",
+     "pubDate": "",
+     "description": "Relating to the requirements for hearings and meetings conducted by the University Interscholastic League.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1428 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01428I.htm",
+     "pubDate": "",
+     "description": "Relating to the functions and duties of the University Interscholastic League.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1429 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01429I.htm",
+     "pubDate": "",
+     "description": "Relating to the administration of the University Interscholastic League.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1430 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01430I.htm",
+     "pubDate": "",
+     "description": "Relating to the right to assistive reproductive technology treatments and procedures, including in vitro fertilization.",
+     "creator": "Ordaz"
+    },
+    {
+     "title": "HB 1431 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01431I.htm",
+     "pubDate": "",
+     "description": "Relating to exceptions to and the repeal of certain laws prohibiting abortion.",
+     "creator": "Howard"
+    },
+    {
+     "title": "HB 1432 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01432I.htm",
+     "pubDate": "",
+     "description": "Relating to jury instructions regarding parole eligibility and the release on parole of certain inmates convicted of an offense committed when younger than 18 years of age; changing parole eligibility.",
+     "creator": "Jones, Venton"
+    },
+    {
+     "title": "HB 1433 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01433I.htm",
+     "pubDate": "",
+     "description": "Relating to the applicability of prohibitions on municipal or county regulations on the rental or leasing of housing accommodations.",
+     "creator": "Smith"
+    },
+    {
+     "title": "HJR 87 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00087I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to provide for an exemption from ad valorem taxation of the amount of the market value of residential real property that arises from the installation in the property of certain energy efficiency-related improvements.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "SB 489 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00489I.htm",
+     "pubDate": "",
+     "description": "Relating to a fee charged by the Texas Department of Licensing and Regulation on each commercial transaction for electric vehicle charging and the deposit of that money to the state highway fund; authorizing a fee.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 490 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00490I.htm",
+     "pubDate": "",
+     "description": "Relating to a required warning notice in an advertisement or promotion for a vaccine; imposing a civil penalty.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 491 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00491I.htm",
+     "pubDate": "",
+     "description": "Relating to limitations on a private capital firm or sovereign wealth fund agreement with a public institution of higher education's intercollegiate athletics program and the certification and disclosure of the agreements by the institution's governing board.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 492 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00492I.htm",
+     "pubDate": "",
+     "description": "Relating to designating English as the official language of this state.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 493 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00493I.htm",
+     "pubDate": "",
+     "description": "Relating to fees imposed at the time of registration of a vehicle and deposited to the credit of the clean air account or the general revenue fund.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 494 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00494I.htm",
+     "pubDate": "",
+     "description": "Relating to orders providing for the conservatorship of or possession of and access to a child by the child's parents.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 495 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00495I.htm",
+     "pubDate": "",
+     "description": "Relating to requiring certain state contractors, political subdivisions of this state, and private employers to participate in the federal electronic verification of employment authorization program, or E-verify, and authorizing the suspension or revocation of certain licenses held by private employers for certain conduct in relation to the employment of persons not lawfully present.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 496 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00496I.htm",
+     "pubDate": "",
+     "description": "Relating to reporting by school districts regarding special education legal proceedings in which a certain amount of legal fees has been incurred by the district.",
+     "creator": "Hall | Hagenbuch"
+    },
+    {
+     "title": "SB 497 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00497I.htm",
+     "pubDate": "",
+     "description": "Relating to the carrying of concealed handguns by handgun license holders on the campus of a school district or open-enrollment charter school.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 498 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00498I.htm",
+     "pubDate": "",
+     "description": "Relating to the provision of certain benefits and services to persons not lawfully present in the United States.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 499 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00499I.htm",
+     "pubDate": "",
+     "description": "Relating to the notice and petition for the creation of a municipal utility district in certain counties.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 500 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00500I.htm",
+     "pubDate": "",
+     "description": "Relating to civil liability arising out of justified uses of or threats to use force or deadly force.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 501 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00501I.htm",
+     "pubDate": "",
+     "description": "Relating to studies or surveys on children's sexual behavior conducted at or by a public primary or secondary school, a public institution of higher education, a prescription drug manufacturer, a research entity, or another person; creating criminal offenses; imposing civil penalties.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 502 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00502I.htm",
+     "pubDate": "",
+     "description": "Relating to the regulation of chronic wasting disease and the establishment of a pilot program to breed deer resistant to chronic wasting disease.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 504 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00504I.htm",
+     "pubDate": "",
+     "description": "Relating to the establishment of a procedure under which a person may obtain and maintain a lifetime license designation for the person's license to carry a handgun; providing for a fee.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 505 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00505I.htm",
+     "pubDate": "",
+     "description": "Relating to judicial instruction on the parent-child relationship.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 506 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00506I.htm",
+     "pubDate": "",
+     "description": "Relating to the adoption and voidability of certain rules proposed by a state agency.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 507 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00507I.htm",
+     "pubDate": "",
+     "description": "Relating to the right of a member of the public to address a governmental body at an open meeting of the body.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 508 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00508I.htm",
+     "pubDate": "",
+     "description": "Relating to increasing the penalty for the criminal offense of keeping a gambling place.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 509 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00509I.htm",
+     "pubDate": "",
+     "description": "Relating to prohibiting the Texas Medical Board from regulating certain physician advertising.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 510 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00510I.htm",
+     "pubDate": "",
+     "description": "Relating to the ownership of breeder deer in this state.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 511 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00511I.htm",
+     "pubDate": "",
+     "description": "Relating to a prohibition on financial incentives offered by this state and its political subdivisions with respect to certain renewable energy facilities.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 512 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00512I.htm",
+     "pubDate": "",
+     "description": "Relating to information requested from the Texas Medical Board by a member, committee, or agency of the legislature.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SCR 3 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SC00003I.htm",
+     "pubDate": "",
+     "description": "Reaffirming commitment to the authority of the United States and Texas Constitutions and duly enacted civil law.",
+     "creator": "Hall"
     }
    ]
   },
