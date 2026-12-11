@@ -1,16 +1,177 @@
 {
  "date": "2026-12-10",
- "fetchedAt": "2026-12-10T01:12:01-06:00",
+ "fetchedAt": "2026-12-10T18:38:21-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/10/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "HB 1434 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01434I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to intimate partner violence awareness training and to the investigation, identification, and reporting of deaths that may involve intimate partner violence.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1435 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01435I.htm",
+     "pubDate": "",
+     "description": "Relating to a reduction of the amount by which certain school districts must reduce their local revenue levels in excess of entitlement under the public school finance system.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1436 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01436I.htm",
+     "pubDate": "",
+     "description": "Relating to the eligibility of certain students enrolled in a postsecondary educational institution for supplemental nutrition assistance program benefits.",
+     "creator": "Smith"
+    },
+    {
+     "title": "HB 1437 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01437I.htm",
+     "pubDate": "",
+     "description": "Relating to expanding a grant program administered by the criminal justice division of the governor's office to address mental health of first responders.",
+     "creator": "Garcia Hernandez, Cassandra"
+    },
+    {
+     "title": "HB 1438 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01438I.htm",
+     "pubDate": "",
+     "description": "Relating to the appointment of an attorney ad litem in a suit filed by the Department of Family and Protective Services requesting a court order for family preservation services.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1439 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01439I.htm",
+     "pubDate": "",
+     "description": "Relating to court-ordered child support for a child in the conservatorship of the Department of Family and Protective Services or a licensed child placing agency.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1440 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01440I.htm",
+     "pubDate": "",
+     "description": "Relating to the confidentiality of eviction case information.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1441 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01441I.htm",
+     "pubDate": "",
+     "description": "Relating to the procedures and findings required for termination of the parent-child relationship involving an alleged or unknown father.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1442 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01442I.htm",
+     "pubDate": "",
+     "description": "Relating to the qualifications for appointment to the governing board of a public institution of higher education.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1443 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01443I.htm",
+     "pubDate": "",
+     "description": "Relating to the establishment of a career and technical education pathways and outcomes reporting grant program by the Texas Education Agency.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1444 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01444I.htm",
+     "pubDate": "",
+     "description": "Relating to the prohibited provision of social transitioning assistance to minors by school districts, governmental entities, and health care facilities and employees of those districts, entities, and facilities; authorizing declaratory and injunctive relief.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1445 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01445I.htm",
+     "pubDate": "",
+     "description": "Relating to English as the designated official language of this state.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1446 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01446I.htm",
+     "pubDate": "",
+     "description": "Relating to the eligibility of a person who is not a United States citizen to be appointed to or serve in a public office or on an advisory board or task force.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1447 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01447I.htm",
+     "pubDate": "",
+     "description": "Relating to motor vehicle key programming or emulating devices and relay attack devices; creating a criminal offense.",
+     "creator": "Morgan"
+    },
+    {
+     "title": "HB 1448 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01448I.htm",
+     "pubDate": "",
+     "description": "Relating to the registration of voters at a polling place and related procedures.",
+     "creator": "Cole"
+    },
+    {
+     "title": "HB 1449 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01449I.htm",
+     "pubDate": "",
+     "description": "Relating to a grant program to provide medical professionals training and operational assistance for tactical emergency medical support provided to a responding high-risk incident tactical unit.",
+     "creator": "Cole"
+    },
+    {
+     "title": "HB 1450 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01450I.htm",
+     "pubDate": "",
+     "description": "Relating to state preemption of and the effect of certain state or federal law on certain municipal and county regulation.",
+     "creator": "Cole"
+    },
+    {
+     "title": "HB 1451 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01451I.htm",
+     "pubDate": "",
+     "description": "Relating to an exemption from ad valorem taxation of the amount of the appraised value of residential real property that arises from the installation in the property of certain energy efficiency-related improvements.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1452 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01452I.htm",
+     "pubDate": "",
+     "description": "Relating to increasing the criminal penalty for certain offenses committed in a vehicle operated by a public transportation system.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1453 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01453I.htm",
+     "pubDate": "",
+     "description": "Relating to notice of rights provided to a patient receiving certain mental health, chemical dependency, or rehabilitation treatment or services at certain inpatient and child-care facilities.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1454 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01454I.htm",
+     "pubDate": "",
+     "description": "Relating to flood safety instruction in public schools.",
+     "creator": "Landgraf"
+    },
+    {
+     "title": "HB 1455 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01455I.htm",
+     "pubDate": "",
+     "description": "Relating to repealing the requirement to display the Ten Commandments in public school classrooms.",
+     "creator": "Carraway"
+    },
+    {
+     "title": "HB 1456 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01456I.htm",
+     "pubDate": "",
+     "description": "Relating to the period of a child's continuous eligibility for Medicaid.",
+     "creator": "Cortez"
+    },
+    {
+     "title": "HR 35 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00035I.htm",
+     "pubDate": "",
+     "description": "Honoring Doug Reuter of Corinth for his professional and civic contributions.",
+     "creator": "Hayes"
     }
    ]
   },
@@ -18,11 +179,32 @@
    "channelDescription": "Bills filed on 12/10/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "SB 513 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to a recognized designation under a public school's local optional teacher designation system for a classroom teacher who is a licensed and certified dyslexia practitioner or therapist.",
+     "creator": "Hinojosa, Juan \"Chuy\""
+    },
+    {
+     "title": "SB 514 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to a judgment in an action against a person falsely implying governmental affiliation.",
+     "creator": "Hinojosa, Juan \"Chuy\""
+    },
+    {
+     "title": "SB 515 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the issuance of a protective order or magistrate's order for emergency protection based on the commission of certain sexual offenses or compelling prostitution and to the violation of those orders or certain other court orders or conditions of bond.",
+     "creator": "Hinojosa, Juan \"Chuy\""
+    },
+    {
+     "title": "SB 516 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the authority of certain municipalities to use certain tax revenue for certain qualified projects.",
+     "creator": "Hinojosa, Juan \"Chuy\""
     }
    ]
   },
@@ -30,11 +212,186 @@
    "channelDescription": "Bill text published on 12/10/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
    "items": [
     {
-     "title": "No bill text has been published today.",
-     "link": "",
+     "title": "HB 1433 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01433I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to the applicability of prohibitions on municipal or county regulations on the rental or leasing of housing accommodations.",
+     "creator": "Smith"
+    },
+    {
+     "title": "HB 1434 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01434I.htm",
+     "pubDate": "",
+     "description": "Relating to intimate partner violence awareness training and to the investigation, identification, and reporting of deaths that may involve intimate partner violence.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1435 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01435I.htm",
+     "pubDate": "",
+     "description": "Relating to a reduction of the amount by which certain school districts must reduce their local revenue levels in excess of entitlement under the public school finance system.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1436 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01436I.htm",
+     "pubDate": "",
+     "description": "Relating to the eligibility of certain students enrolled in a postsecondary educational institution for supplemental nutrition assistance program benefits.",
+     "creator": "Smith"
+    },
+    {
+     "title": "HB 1437 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01437I.htm",
+     "pubDate": "",
+     "description": "Relating to expanding a grant program administered by the criminal justice division of the governor's office to address mental health of first responders.",
+     "creator": "Garcia Hernandez, Cassandra"
+    },
+    {
+     "title": "HB 1438 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01438I.htm",
+     "pubDate": "",
+     "description": "Relating to the appointment of an attorney ad litem in a suit filed by the Department of Family and Protective Services requesting a court order for family preservation services.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1439 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01439I.htm",
+     "pubDate": "",
+     "description": "Relating to court-ordered child support for a child in the conservatorship of the Department of Family and Protective Services or a licensed child placing agency.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1440 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01440I.htm",
+     "pubDate": "",
+     "description": "Relating to the confidentiality of eviction case information.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1441 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01441I.htm",
+     "pubDate": "",
+     "description": "Relating to the procedures and findings required for termination of the parent-child relationship involving an alleged or unknown father.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1442 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01442I.htm",
+     "pubDate": "",
+     "description": "Relating to the qualifications for appointment to the governing board of a public institution of higher education.",
+     "creator": "Collier"
+    },
+    {
+     "title": "HB 1443 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01443I.htm",
+     "pubDate": "",
+     "description": "Relating to the establishment of a career and technical education pathways and outcomes reporting grant program by the Texas Education Agency.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1444 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01444I.htm",
+     "pubDate": "",
+     "description": "Relating to the prohibited provision of social transitioning assistance to minors by school districts, governmental entities, and health care facilities and employees of those districts, entities, and facilities; authorizing declaratory and injunctive relief.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1445 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01445I.htm",
+     "pubDate": "",
+     "description": "Relating to English as the designated official language of this state.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1446 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01446I.htm",
+     "pubDate": "",
+     "description": "Relating to the eligibility of a person who is not a United States citizen to be appointed to or serve in a public office or on an advisory board or task force.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1447 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01447I.htm",
+     "pubDate": "",
+     "description": "Relating to motor vehicle key programming or emulating devices and relay attack devices; creating a criminal offense.",
+     "creator": "Morgan"
+    },
+    {
+     "title": "HB 1448 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01448I.htm",
+     "pubDate": "",
+     "description": "Relating to the registration of voters at a polling place and related procedures.",
+     "creator": "Cole"
+    },
+    {
+     "title": "HB 1449 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01449I.htm",
+     "pubDate": "",
+     "description": "Relating to a grant program to provide medical professionals training and operational assistance for tactical emergency medical support provided to a responding high-risk incident tactical unit.",
+     "creator": "Cole"
+    },
+    {
+     "title": "HB 1450 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01450I.htm",
+     "pubDate": "",
+     "description": "Relating to state preemption of and the effect of certain state or federal law on certain municipal and county regulation.",
+     "creator": "Cole"
+    },
+    {
+     "title": "HB 1451 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01451I.htm",
+     "pubDate": "",
+     "description": "Relating to an exemption from ad valorem taxation of the amount of the appraised value of residential real property that arises from the installation in the property of certain energy efficiency-related improvements.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1452 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01452I.htm",
+     "pubDate": "",
+     "description": "Relating to increasing the criminal penalty for certain offenses committed in a vehicle operated by a public transportation system.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1453 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01453I.htm",
+     "pubDate": "",
+     "description": "Relating to notice of rights provided to a patient receiving certain mental health, chemical dependency, or rehabilitation treatment or services at certain inpatient and child-care facilities.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1454 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01454I.htm",
+     "pubDate": "",
+     "description": "Relating to flood safety instruction in public schools.",
+     "creator": "Landgraf"
+    },
+    {
+     "title": "HB 1455 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01455I.htm",
+     "pubDate": "",
+     "description": "Relating to repealing the requirement to display the Ten Commandments in public school classrooms.",
+     "creator": "Carraway"
+    },
+    {
+     "title": "HB 1456 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01456I.htm",
+     "pubDate": "",
+     "description": "Relating to the period of a child's continuous eligibility for Medicaid.",
+     "creator": "Cortez"
+    },
+    {
+     "title": "HR 35 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00035I.htm",
+     "pubDate": "",
+     "description": "Honoring Doug Reuter of Corinth for his professional and civic contributions.",
+     "creator": "Hayes"
+    },
+    {
+     "title": "SB 503 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00503I.htm",
+     "pubDate": "",
+     "description": "Relating to complaint information and to rulemaking and disciplinary procedures of the Texas Medical Board.",
+     "creator": "Hall"
     }
    ]
   },
