@@ -1,16 +1,149 @@
 {
  "date": "2026-12-14",
- "fetchedAt": "2026-12-14T01:27:58-06:00",
+ "fetchedAt": "2026-12-14T18:50:05-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/14/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "HB 1474 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01474I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to a Department of Public Safety program to provide grants to public improvement districts for services for homeless individuals.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1475 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01475I.htm",
+     "pubDate": "",
+     "description": "Relating to the contents of a family service plan and a deadline for completing services under a family service plan.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1476 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01476I.htm",
+     "pubDate": "",
+     "description": "Relating to the establishment by The University of Texas System of an endometriosis data and biorepository program at The University of Texas Southwestern Medical Center.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1477 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01477I.htm",
+     "pubDate": "",
+     "description": "Relating to the delegation to a pharmacy technician of a pharmacist's authority to administer an immunization or vaccine.",
+     "creator": "Darby"
+    },
+    {
+     "title": "HB 1478 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01478I.htm",
+     "pubDate": "",
+     "description": "Relating to the authority of a municipality to regulate accessory commercial units on residential lots.",
+     "creator": "McGee"
+    },
+    {
+     "title": "HB 1479 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01479I.htm",
+     "pubDate": "",
+     "description": "Relating to the system for appraising property for ad valorem tax and school finance purposes.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1480 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01480I.htm",
+     "pubDate": "",
+     "description": "Relating to amendments to a nonprofit corporation's certificate of formation or bylaws that alter member voting rights.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1481 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01481I.htm",
+     "pubDate": "",
+     "description": "Relating to the length of time that the notice of certain meetings held by a governmental body must be posted under the open meetings law.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1482 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01482I.htm",
+     "pubDate": "",
+     "description": "Relating to the Social Work Licensure Compact; authorizing fees.",
+     "creator": "Darby"
+    },
+    {
+     "title": "HB 1483 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01483I.htm",
+     "pubDate": "",
+     "description": "Relating to notification and disclosure to county or district attorneys of records and information concerning reports of child abuse or neglect and investigations of certain reports of child abuse or neglect.",
+     "creator": "Curry"
+    },
+    {
+     "title": "HB 1484 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01484I.htm",
+     "pubDate": "",
+     "description": "Relating to liability limits in a health care liability claim.",
+     "creator": "Pierson"
+    },
+    {
+     "title": "HB 1485 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01485I.htm",
+     "pubDate": "",
+     "description": "Relating to the governance of public institutions of higher education, including the repeal of provisions regarding a general education curriculum review, a review of minor degree and certificate programs, hiring for certain administrative positions, and the Texas Higher Education Coordinating Board Office of the Ombudsman.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1486 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01486I.htm",
+     "pubDate": "",
+     "description": "Relating to the repeal of certain requirements regarding diversity, equity, and inclusion initiatives at public institutions of higher education.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1487 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01487I.htm",
+     "pubDate": "",
+     "description": "Relating to notice for certain defendants regarding the unlawful possession or acquisition of a firearm or ammunition.",
+     "creator": "Ordaz"
+    },
+    {
+     "title": "HB 1488 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01488I.htm",
+     "pubDate": "",
+     "description": "Relating to the management, operation, and contract authority of open-enrollment charter schools.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1489 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01489I.htm",
+     "pubDate": "",
+     "description": "Relating to requiring a permit issued by the Texas Commission on Environmental Quality for the construction of a large data center.",
+     "creator": "Kerwin"
+    },
+    {
+     "title": "HB 1490 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01490I.htm",
+     "pubDate": "",
+     "description": "Relating to the employment of certain peace officers, detention officers, county jailers, or firefighters who are injured in the course and scope of duty.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1491 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01491I.htm",
+     "pubDate": "",
+     "description": "Relating to the investigation of municipal fire fighters in certain municipalities.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1492 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01492I.htm",
+     "pubDate": "",
+     "description": "Relating to the eligibility of certain first responders for workers' compensation benefits for post-traumatic stress disorder under the workers' compensation system.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HJR 88 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00088I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to provide that the appraised value of a parcel of single-family residential real property for ad valorem tax purposes for the first tax year in which the owner owns the property on January 1 is the market value of the property and that, if the owner purchased the property, the purchase price of the property is considered to be the market value of the property for that tax year and to limit increases in the appraised value of the property for subsequent tax years based on the inflation and population growth rates.",
+     "creator": "Vasut"
     }
    ]
   },
@@ -30,11 +163,144 @@
    "channelDescription": "Bill text published on 12/14/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
    "items": [
     {
-     "title": "No bill text has been published today.",
-     "link": "",
+     "title": "HB 1474 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01474I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to a Department of Public Safety program to provide grants to public improvement districts for services for homeless individuals.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1475 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01475I.htm",
+     "pubDate": "",
+     "description": "Relating to the contents of a family service plan and a deadline for completing services under a family service plan.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1476 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01476I.htm",
+     "pubDate": "",
+     "description": "Relating to the establishment by The University of Texas System of an endometriosis data and biorepository program at The University of Texas Southwestern Medical Center.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1477 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01477I.htm",
+     "pubDate": "",
+     "description": "Relating to the delegation to a pharmacy technician of a pharmacist's authority to administer an immunization or vaccine.",
+     "creator": "Darby"
+    },
+    {
+     "title": "HB 1478 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01478I.htm",
+     "pubDate": "",
+     "description": "Relating to the authority of a municipality to regulate accessory commercial units on residential lots.",
+     "creator": "McGee"
+    },
+    {
+     "title": "HB 1479 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01479I.htm",
+     "pubDate": "",
+     "description": "Relating to the system for appraising property for ad valorem tax and school finance purposes.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1480 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01480I.htm",
+     "pubDate": "",
+     "description": "Relating to amendments to a nonprofit corporation's certificate of formation or bylaws that alter member voting rights.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1481 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01481I.htm",
+     "pubDate": "",
+     "description": "Relating to the length of time that the notice of certain meetings held by a governmental body must be posted under the open meetings law.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1482 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01482I.htm",
+     "pubDate": "",
+     "description": "Relating to the Social Work Licensure Compact; authorizing fees.",
+     "creator": "Darby"
+    },
+    {
+     "title": "HB 1483 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01483I.htm",
+     "pubDate": "",
+     "description": "Relating to notification and disclosure to county or district attorneys of records and information concerning reports of child abuse or neglect and investigations of certain reports of child abuse or neglect.",
+     "creator": "Curry"
+    },
+    {
+     "title": "HB 1484 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01484I.htm",
+     "pubDate": "",
+     "description": "Relating to liability limits in a health care liability claim.",
+     "creator": "Pierson"
+    },
+    {
+     "title": "HB 1485 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01485I.htm",
+     "pubDate": "",
+     "description": "Relating to the governance of public institutions of higher education, including the repeal of provisions regarding a general education curriculum review, a review of minor degree and certificate programs, hiring for certain administrative positions, and the Texas Higher Education Coordinating Board Office of the Ombudsman.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1486 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01486I.htm",
+     "pubDate": "",
+     "description": "Relating to the repeal of certain requirements regarding diversity, equity, and inclusion initiatives at public institutions of higher education.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1487 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01487I.htm",
+     "pubDate": "",
+     "description": "Relating to notice for certain defendants regarding the unlawful possession or acquisition of a firearm or ammunition.",
+     "creator": "Ordaz"
+    },
+    {
+     "title": "HB 1488 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01488I.htm",
+     "pubDate": "",
+     "description": "Relating to the management, operation, and contract authority of open-enrollment charter schools.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1489 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01489I.htm",
+     "pubDate": "",
+     "description": "Relating to requiring a permit issued by the Texas Commission on Environmental Quality for the construction of a large data center.",
+     "creator": "Kerwin"
+    },
+    {
+     "title": "HB 1490 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01490I.htm",
+     "pubDate": "",
+     "description": "Relating to the employment of certain peace officers, detention officers, county jailers, or firefighters who are injured in the course and scope of duty.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1491 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01491I.htm",
+     "pubDate": "",
+     "description": "Relating to the investigation of municipal fire fighters in certain municipalities.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HB 1492 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01492I.htm",
+     "pubDate": "",
+     "description": "Relating to the eligibility of certain first responders for workers' compensation benefits for post-traumatic stress disorder under the workers' compensation system.",
+     "creator": "Canales"
+    },
+    {
+     "title": "HJR 88 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00088I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to provide that the appraised value of a parcel of single-family residential real property for ad valorem tax purposes for the first tax year in which the owner owns the property on January 1 is the market value of the property and that, if the owner purchased the property, the purchase price of the property is considered to be the market value of the property for that tax year and to limit increases in the appraised value of the property for subsequent tax years based on the inflation and population growth rates.",
+     "creator": "Vasut"
     }
    ]
   },
