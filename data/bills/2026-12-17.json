@@ -1,0 +1,847 @@
+{
+ "date": "2026-12-17",
+ "fetchedAt": "2026-12-17T17:57:05-06:00",
+ "feeds": {
+  "todaysfiledhouse": {
+   "channelDescription": "Bills filed on 12/17/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
+   "items": [
+    {
+     "title": "HB 1521 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01521I.htm",
+     "pubDate": "",
+     "description": "Relating to the rights of certain parties in connection with the performance of certain tests on certain inactive wells subject to the jurisdiction of the Railroad Commission of Texas.",
+     "creator": "Morales, Eddie"
+    },
+    {
+     "title": "HB 1522 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01522I.htm",
+     "pubDate": "",
+     "description": "Relating to the charging instrument in the prosecution of the offense of resisting arrest.",
+     "creator": "Dutton"
+    },
+    {
+     "title": "HB 1523 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01523I.htm",
+     "pubDate": "",
+     "description": "Relating to health benefit plan coverage for hormone testing.",
+     "creator": "Pierson"
+    },
+    {
+     "title": "HB 1524 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01524I.htm",
+     "pubDate": "",
+     "description": "Relating to customers eligible for a discount program provided by a toll project entity.",
+     "creator": "Curry"
+    },
+    {
+     "title": "HB 1526 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01526I.htm",
+     "pubDate": "",
+     "description": "Relating to aquifer storage and recovery projects that transect a portion of the Edwards Aquifer.",
+     "creator": "Cole"
+    },
+    {
+     "title": "HB 1527 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01527I.htm",
+     "pubDate": "",
+     "description": "Relating to the continuation of health care provider participation programs by certain local governments.",
+     "creator": "Landgraf"
+    },
+    {
+     "title": "HB 1528 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01528I.htm",
+     "pubDate": "",
+     "description": "Relating to the calculation of average daily attendance for purposes of the Foundation School Program.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1529 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01529I.htm",
+     "pubDate": "",
+     "description": "Relating to state preemption of and the effect of certain state or federal law on certain municipal and county regulation.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1531 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01531I.htm",
+     "pubDate": "",
+     "description": "Relating to repealing criminal penalties associated with toll violations.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1532 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01532I.htm",
+     "pubDate": "",
+     "description": "Relating to an exemption from sales and use taxes for certain resale clothing and footwear items.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1533 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01533I.htm",
+     "pubDate": "",
+     "description": "Relating to the capacity of minors to consent to contraception-related examination or medical treatment.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1534 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01534I.htm",
+     "pubDate": "",
+     "description": "Relating to the medical accuracy of informational materials given to a woman seeking an abortion.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1536 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01536I.htm",
+     "pubDate": "",
+     "description": "Relating to a limitation on increases in the appraised value of certain real property other than a residence homestead for ad valorem tax purposes.",
+     "creator": "Barry"
+    },
+    {
+     "title": "HCR 29 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HC00029I.htm",
+     "pubDate": "",
+     "description": "Designating the Thursday of Holy Week as Christianity Appreciation Day for a 10-year period ending in 2037.",
+     "creator": "Shofner"
+    },
+    {
+     "title": "HJR 90 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00090I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to allow the legislature to override a veto of the governor following a legislative session.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HJR 91 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00091I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property other than a residence homestead for ad valorem tax purposes.",
+     "creator": "Barry"
+    },
+    {
+     "title": "HR 39 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00039I.htm",
+     "pubDate": "",
+     "description": "In memory of Lorenzo Salgado Araujo of Houston.",
+     "creator": "Martinez Fischer"
+    }
+   ]
+  },
+  "todaysfiledsenate": {
+   "channelDescription": "Bills filed on 12/17/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
+   "items": [
+    {
+     "title": "SB 532 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00532I.htm",
+     "pubDate": "",
+     "description": "Relating to increasing the criminal penalties for unauthorized possession of a catalytic converter.",
+     "creator": "Alvarado"
+    },
+    {
+     "title": "SB 533 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00533I.htm",
+     "pubDate": "",
+     "description": "Relating to requiring certain persons prohibited by law from owning, possessing, or controlling a firearm to dispose of firearms owned, possessed, or controlled by the person.",
+     "creator": "Alvarado"
+    },
+    {
+     "title": "SB 534 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00534I.htm",
+     "pubDate": "",
+     "description": "Relating to training for peace officers on interacting with persons with autism spectrum disorder.",
+     "creator": "Alvarado"
+    },
+    {
+     "title": "SB 535 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00535I.htm",
+     "pubDate": "",
+     "description": "Relating to enforcement of municipal ordinances by certain sheriffs and constables.",
+     "creator": "Alvarado"
+    },
+    {
+     "title": "SB 536 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the number of individuals for which a school district may receive preparing and retaining educators through partnership program allotments under the Foundation School Program.",
+     "creator": "Rehmet"
+    },
+    {
+     "title": "SB 537 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the repeal of the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a taxing unit.",
+     "creator": "Cook, David"
+    },
+    {
+     "title": "SB 538 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the authority of the commissioners court of a county to regulate noise levels in residential areas; creating a criminal offense.",
+     "creator": "Cook, David"
+    },
+    {
+     "title": "SB 539 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the use of municipal hotel occupancy tax revenue in certain municipalities.",
+     "creator": "Cook, David"
+    },
+    {
+     "title": "SB 540 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the punishment for the offense of burglary of a vehicle involving theft of a firearm; increasing a criminal penalty.",
+     "creator": "Cook, David"
+    },
+    {
+     "title": "SB 541 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to increasing the criminal penalty for assault of a retail establishment employee and providing for a model warning sign that retail establishments may use to provide notice regarding the penalty.",
+     "creator": "Cook, David"
+    },
+    {
+     "title": "SB 542 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to a comprehensive review of the centralized accounting and payroll system by the Department of Information Resources.",
+     "creator": "Cook, David"
+    },
+    {
+     "title": "SB 543 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to advanced air mobility.",
+     "creator": "Cook, David"
+    },
+    {
+     "title": "SB 544 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the standard of proof and related procedural matters in the issuance of a family violence protective order and in a suit affecting the parent-child relationship.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 545 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to audio requirements for the live broadcast and archived recording of a governmental entity's open meeting.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 546 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the applicability of sex offender registration requirements to an offense committed in another jurisdiction for which a person would be required to register as a sex offender in that jurisdiction.",
+     "creator": "Hall"
+    },
+    {
+     "title": "SB 547 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to a Texas Department of Criminal Justice record of information regarding death penalty drugs.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 548 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to additional requirements for individualized education programs developed for children with autism, including notice to the child's parent regarding those requirements.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 549 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the collection and confidentiality of information regarding firearms in agency foster homes.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 550 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to tuition and fee exemptions at public institutions of higher education for certain students who were under the conservatorship of the Department of Family and Protective Services.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 551 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to personal leave for wellness provided for school district employees.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 552 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to restrictions on the use of social security numbers to register the age of users by digital service providers.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 553 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to vouchers distributed through the specialized telecommunications assistance program.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 554 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to information regarding Texas Department of Criminal Justice parenting programs.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 555 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the posting of immigration law enforcement agreement signs in each municipality or county that has entered into such an agreement.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 556 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to a task force on pollinator health.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 557 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to a required waiting period for firearm transfers to persons 18 years of age or older but younger than 21 years of age; creating a criminal offense.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 558 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to judicial training requirements regarding the needs of individuals with disabilities.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 559 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the delivery of the documents that are required for the transfer of a defendant from a county to the Texas Department of Criminal Justice.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 560 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the governance of public institutions of higher education, including the repeal of provisions regarding a general education curriculum review, a review of minor degree and certificate programs, hiring for certain administrative positions, and the Texas Higher Education Coordinating Board Office of the Ombudsman.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 561 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the requirement and study of group health benefit plan coverage for serious emotional disturbance of a child.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 562 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to access to an adult changing station in the Capitol.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 563 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to an interim study by the State Office of Risk Management regarding property and casualty insurance costs incurred by public schools.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 564 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to personal leave provided for a classroom teacher to testify at a public hearing.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 565 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to redesignating Cesar Chavez Day as Farmworkers Appreciation Day.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 566 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to an attack by a dangerous dog.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 567 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the cremation of human remains by alkaline hydrolysis.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 568 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the collection and availability of information on inpatient pediatric psychiatric beds at hospitals providing mental health or chemical dependency services.",
+     "creator": "Men\u00e9ndez"
+    },
+    {
+     "title": "SB 569 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the consideration of criminal history record information of applicants for public employment or an occupational license.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 570 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to Medicaid coverage and reimbursement for emergency outpatient dialysis treatment provided to undocumented individuals with end stage renal disease.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 571 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to a process for developing policies and standards for first call resolution rates for health and human services system hotlines and call centers.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 572 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to informed consent for certain screening tests.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 573 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to notice to property owners regarding certain stationary LP-gas installations.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 574 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the provision by the Texas Commission on Environmental Quality to the pertinent state representative and state senator of certain administrative actions of the commission.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 575 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the penalties for certain littering offenses; increasing criminal fines.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 576 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the age of a child at which a juvenile court may exercise jurisdiction over the child and to the minimum age of criminal responsibility.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 577 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to vegetation management by electric utilities and telecommunications providers.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 578 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to prohibiting the use of electric resistance as a primary heat source in certain residential buildings.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 579 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the emergency service fee collected by a wireless service provider; providing for the increase of a fee amount.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 580 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the state historically underutilized business program; creating a criminal offense.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 581 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the creation of the Texas African American Heritage Commission.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 582 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to a requirement that a person provide or contribute to the cost of child care for the person's employees in order to be eligible to receive a limitation on the taxable value of the person's property for school district maintenance and operations ad valorem tax purposes.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 583 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the creation of the child-care advisory council.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 584 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to repealing the prohibition on the use of state money for the urban farm microenterprise support program.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 585 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to a franchise tax credit for taxable entities that provide child care.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 586 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the creation of the Texas Advanced Research Institute.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 587 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to a franchise tax credit for entities that establish a grocery store or healthy corner store in a food desert.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 588 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the issuance of obligations by certain counties to pay the unfunded liabilities of those counties to a public retirement system.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 589 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the inspection of group homes by county fire marshals.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 590 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the enforcement of municipal rules, ordinances, or police regulations prohibiting illegal dumping; increasing a penalty.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 591 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the continuation of a limitation on increases in the appraised value of a residence homestead for ad valorem tax purposes if the property is acquired by and qualifies as the homestead of an heir of the owner or the owner's spouse or surviving spouse.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 592 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the eligibility of municipal solid waste personnel for the Homes for Texas Heroes home loan program.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 593 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Relating to the eligibility of nurses for the Homes for Texas Heroes home loan program.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SCR 4 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Designating the pecan praline as the official State Candy of Texas and directing the Texas Department of Agriculture to promote the pecan praline as part of the state's efforts to support Texas horticulture, agronomy, and agricultural products.",
+     "creator": "Cook, David"
+    },
+    {
+     "title": "SCR 5 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Designating the Thursday of Holy Week as Christianity Appreciation Day.",
+     "creator": "Hall | Cook, David | Hagenbuch | Hinojosa, Adam | King | et al."
+    },
+    {
+     "title": "SJR 18 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to repeal the limit on the maximum amount of the local option residence homestead exemption from ad valorem taxation by a political subdivision.",
+     "creator": "Cook, David"
+    },
+    {
+     "title": "SJR 19 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/textNotAvailable.html",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to provide for the continuation of a limitation on the maximum appraised value of a residence homestead for ad valorem tax purposes if the property is acquired by and qualifies as the homestead of an heir of the owner or the owner's spouse or surviving spouse.",
+     "creator": "Miles"
+    }
+   ]
+  },
+  "todaysbilltext": {
+   "channelDescription": "Bill text published on 12/17/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
+   "items": [
+    {
+     "title": "HB 1521 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01521I.htm",
+     "pubDate": "",
+     "description": "Relating to the rights of certain parties in connection with the performance of certain tests on certain inactive wells subject to the jurisdiction of the Railroad Commission of Texas.",
+     "creator": "Morales, Eddie"
+    },
+    {
+     "title": "HB 1522 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01522I.htm",
+     "pubDate": "",
+     "description": "Relating to the charging instrument in the prosecution of the offense of resisting arrest.",
+     "creator": "Dutton"
+    },
+    {
+     "title": "HB 1523 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01523I.htm",
+     "pubDate": "",
+     "description": "Relating to health benefit plan coverage for hormone testing.",
+     "creator": "Pierson"
+    },
+    {
+     "title": "HB 1524 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01524I.htm",
+     "pubDate": "",
+     "description": "Relating to customers eligible for a discount program provided by a toll project entity.",
+     "creator": "Curry"
+    },
+    {
+     "title": "HB 1526 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01526I.htm",
+     "pubDate": "",
+     "description": "Relating to aquifer storage and recovery projects that transect a portion of the Edwards Aquifer.",
+     "creator": "Cole"
+    },
+    {
+     "title": "HB 1527 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01527I.htm",
+     "pubDate": "",
+     "description": "Relating to the continuation of health care provider participation programs by certain local governments.",
+     "creator": "Landgraf"
+    },
+    {
+     "title": "HB 1528 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01528I.htm",
+     "pubDate": "",
+     "description": "Relating to the calculation of average daily attendance for purposes of the Foundation School Program.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1529 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01529I.htm",
+     "pubDate": "",
+     "description": "Relating to state preemption of and the effect of certain state or federal law on certain municipal and county regulation.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1531 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01531I.htm",
+     "pubDate": "",
+     "description": "Relating to repealing criminal penalties associated with toll violations.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1532 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01532I.htm",
+     "pubDate": "",
+     "description": "Relating to an exemption from sales and use taxes for certain resale clothing and footwear items.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1533 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01533I.htm",
+     "pubDate": "",
+     "description": "Relating to the capacity of minors to consent to contraception-related examination or medical treatment.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1534 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01534I.htm",
+     "pubDate": "",
+     "description": "Relating to the medical accuracy of informational materials given to a woman seeking an abortion.",
+     "creator": "Rodr\u00edguez Ramos"
+    },
+    {
+     "title": "HB 1536 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01536I.htm",
+     "pubDate": "",
+     "description": "Relating to a limitation on increases in the appraised value of certain real property other than a residence homestead for ad valorem tax purposes.",
+     "creator": "Barry"
+    },
+    {
+     "title": "HCR 29 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HC00029I.htm",
+     "pubDate": "",
+     "description": "Designating the Thursday of Holy Week as Christianity Appreciation Day for a 10-year period ending in 2037.",
+     "creator": "Shofner"
+    },
+    {
+     "title": "HJR 90 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00090I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to allow the legislature to override a veto of the governor following a legislative session.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HJR 91 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00091I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to limit the maximum appraised value of real property other than a residence homestead for ad valorem tax purposes.",
+     "creator": "Barry"
+    },
+    {
+     "title": "HR 39 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00039I.htm",
+     "pubDate": "",
+     "description": "In memory of Lorenzo Salgado Araujo of Houston.",
+     "creator": "Martinez Fischer"
+    },
+    {
+     "title": "SB 530 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00530I.htm",
+     "pubDate": "",
+     "description": "Relating to a streamlined approval process for an application to amend a certificate of convenience and necessity for water or wastewater service to facilitate a service area transfer involving a special utility district providing service through 10,000 or more taps or connections.",
+     "creator": "Perry"
+    },
+    {
+     "title": "SB 531 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00531I.htm",
+     "pubDate": "",
+     "description": "Relating to the disqualification of a developer from serving on a special utility district board of directors.",
+     "creator": "Perry"
+    },
+    {
+     "title": "SB 532 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00532I.htm",
+     "pubDate": "",
+     "description": "Relating to increasing the criminal penalties for unauthorized possession of a catalytic converter.",
+     "creator": "Alvarado"
+    },
+    {
+     "title": "SB 533 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00533I.htm",
+     "pubDate": "",
+     "description": "Relating to requiring certain persons prohibited by law from owning, possessing, or controlling a firearm to dispose of firearms owned, possessed, or controlled by the person.",
+     "creator": "Alvarado"
+    },
+    {
+     "title": "SB 534 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00534I.htm",
+     "pubDate": "",
+     "description": "Relating to training for peace officers on interacting with persons with autism spectrum disorder.",
+     "creator": "Alvarado"
+    },
+    {
+     "title": "SB 535 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00535I.htm",
+     "pubDate": "",
+     "description": "Relating to enforcement of municipal ordinances by certain sheriffs and constables.",
+     "creator": "Alvarado"
+    }
+   ]
+  },
+  "todaysbillanalyses": {
+   "channelDescription": "Bill analyses text published on 12/17/2026. An appearance of a bill analysis on this list is due to a new bill analysis being posted, introduction of a new version, or modifications to the format of an existing version.",
+   "items": [
+    {
+     "title": "No bill analyses have been published today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysfiscalnotes": {
+   "channelDescription": "Fiscal notes published on 12/17/2026. An appearance of a fiscal note on this list is due to a new fiscal note being posted, introduction of a new version, or modifications to the format of an existing version.",
+   "items": [
+    {
+     "title": "No fiscal notes have been published today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysbillspassed": {
+   "channelDescription": "Today's Passed Bills",
+   "items": [
+    {
+     "title": "No bills have been passed today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingmeetingshouse": {
+   "channelDescription": "House Committee Meetings for Upcoming Dates",
+   "items": [
+    {
+     "title": "No committee meetings scheduled.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingmeetingssenate": {
+   "channelDescription": "Senate Committee Meetings for Upcoming Dates",
+   "items": [
+    {
+     "title": "No committee meetings scheduled.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingcalendarshouse": {
+   "channelDescription": "House Calendars for Upcoming Dates",
+   "items": [
+    {
+     "title": "No calendars are available.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingcalendarssenate": {
+   "channelDescription": "Senate Calendars for Upcoming Dates",
+   "items": [
+    {
+     "title": "No calendars are available.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  }
+ }
+}
