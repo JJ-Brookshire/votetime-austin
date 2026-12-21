@@ -1,0 +1,147 @@
+{
+ "date": "2026-12-21",
+ "fetchedAt": "2026-12-21T08:37:18-06:00",
+ "feeds": {
+  "todaysfiledhouse": {
+   "channelDescription": "Bills filed on 12/21/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
+   "items": [
+    {
+     "title": "HB 1562 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01562I.htm",
+     "pubDate": "",
+     "description": "Relating to the eligibility of a Federation Internationale de l'Automobile (FIA) World Endurance Championship international automobile race for funding under the major events reimbursement program.",
+     "creator": "Flores"
+    },
+    {
+     "title": "HB 1563 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01563I.htm",
+     "pubDate": "",
+     "description": "Relating to the applicability of certain laws affecting indemnification agreements to certain contracts or agreements pertaining to electric utility infrastructure.",
+     "creator": "Dean"
+    }
+   ]
+  },
+  "todaysfiledsenate": {
+   "channelDescription": "Bills filed on 12/21/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
+   "items": [
+    {
+     "title": "No bills have been filed today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysbilltext": {
+   "channelDescription": "Bill text published on 12/21/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
+   "items": [
+    {
+     "title": "HB 1551 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01551I.htm",
+     "pubDate": "",
+     "description": "Relating to the age at which a person in this state may marry, the validity and annulment of certain marriages, the rights of a party to a void marriage entered into when the party was a minor, certain affirmative defenses to prosecution for sexual offenses, notice to a minor in a proceeding to remove the disabilities of minority, and health benefit plan coverage for certain children.",
+     "creator": "McGee"
+    },
+    {
+     "title": "HB 1562 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01562I.htm",
+     "pubDate": "",
+     "description": "Relating to the eligibility of a Federation Internationale de l'Automobile (FIA) World Endurance Championship international automobile race for funding under the major events reimbursement program.",
+     "creator": "Flores"
+    },
+    {
+     "title": "HB 1563 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01563I.htm",
+     "pubDate": "",
+     "description": "Relating to the applicability of certain laws affecting indemnification agreements to certain contracts or agreements pertaining to electric utility infrastructure.",
+     "creator": "Dean"
+    }
+   ]
+  },
+  "todaysbillanalyses": {
+   "channelDescription": "Bill analyses text published on 12/21/2026. An appearance of a bill analysis on this list is due to a new bill analysis being posted, introduction of a new version, or modifications to the format of an existing version.",
+   "items": [
+    {
+     "title": "No bill analyses have been published today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysfiscalnotes": {
+   "channelDescription": "Fiscal notes published on 12/21/2026. An appearance of a fiscal note on this list is due to a new fiscal note being posted, introduction of a new version, or modifications to the format of an existing version.",
+   "items": [
+    {
+     "title": "No fiscal notes have been published today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "todaysbillspassed": {
+   "channelDescription": "Today's Passed Bills",
+   "items": [
+    {
+     "title": "No bills have been passed today.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingmeetingshouse": {
+   "channelDescription": "House Committee Meetings for Upcoming Dates",
+   "items": [
+    {
+     "title": "No committee meetings scheduled.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingmeetingssenate": {
+   "channelDescription": "Senate Committee Meetings for Upcoming Dates",
+   "items": [
+    {
+     "title": "No committee meetings scheduled.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingcalendarshouse": {
+   "channelDescription": "House Calendars for Upcoming Dates",
+   "items": [
+    {
+     "title": "No calendars are available.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  },
+  "upcomingcalendarssenate": {
+   "channelDescription": "Senate Calendars for Upcoming Dates",
+   "items": [
+    {
+     "title": "No calendars are available.",
+     "link": "",
+     "pubDate": "",
+     "description": "",
+     "creator": ""
+    }
+   ]
+  }
+ }
+}
