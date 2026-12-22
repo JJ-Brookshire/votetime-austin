@@ -8,14 +8,15 @@ Writes data/filed/YYYY-MM-DD.json (one file per filing day) + data/raw/<session>
 Usage: backfill_tlo.py [SESSION ...]   (default 90R)"""
 import os,re,sys,json,gzip,html,glob,time,urllib.request
 from concurrent.futures import ThreadPoolExecutor
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import fetch_retry
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA={"User-Agent":"Mozilla/5.0 VoteTime-archive"}
 def get(u,tries=2):
-    for i in range(tries):
-        try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=25).read().decode("utf-8","replace")
-        except Exception as e:
-            err=e; time.sleep(1)
-    raise err
+    # History pages: unchanged behavior (2 tries, 1 s apart, any error retried).
+    return fetch_retry.fetch(u,UA,timeout=25,tries=tries,delays=(1,),retry_all=True).decode("utf-8","replace")
+def get_report(u):
+    # Filed-bill reports: retry transient failures (connection refused, timeouts, 5xx) with backoff.
+    return fetch_retry.fetch(u,UA,timeout=25).decode("utf-8","replace")
 T=lambda s:html.unescape(re.sub(r"<[^>]+>","",s)).replace("\xa0"," ").strip()
 def iso(d): m,dd,y=d.split("/"); return f"{y}-{m}-{dd}"
 def parse_report(h,sess):
@@ -47,7 +48,7 @@ def main():
     for sess in sessions:
         rows=[]
         for rep in ("housefiled","senatefiled"):
-            h=get(f"https://capitol.texas.gov/Reports/Report.aspx?LegSess={sess}&ID={rep}")
+            h=get_report(f"https://capitol.texas.gov/Reports/Report.aspx?LegSess={sess}&ID={rep}")
             gzip.open(f"{ROOT}/data/raw/{sess}-{rep}.html.gz","wt",encoding="utf-8").write(h)
             r=parse_report(h,sess); print(sess,rep,len(r),"bills parsed",flush=True)
             for x in r: x["chamber"]="House" if rep=="housefiled" else "Senate"

@@ -4,6 +4,7 @@ Stdlib only. Date is America/Chicago. Usage: snapshot.py [--from-dir DIR] (seed 
 import sys, os, re, json, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime
 from zoneinfo import ZoneInfo
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import fetch_retry
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FEEDS=["todaysfiledhouse","todaysfiledsenate","todaysbilltext","todaysbillanalyses","todaysfiscalnotes","todaysbillspassed","upcomingmeetingshouse","upcomingmeetingssenate","upcomingcalendarshouse","upcomingcalendarssenate"]
 URL="https://capitol.texas.gov/MyTLO/RSS/RSS.aspx?Type="
@@ -26,7 +27,7 @@ def main():
                 if not os.path.exists(p): continue
                 raw=open(p,"rb").read()
             else:
-                raw=urllib.request.urlopen(urllib.request.Request(URL+f,headers={"User-Agent":"Mozilla/5.0 VoteTime-archive"}),timeout=60).read()
+                raw=fetch_retry.fetch(URL+f,{"User-Agent":"Mozilla/5.0 VoteTime-archive"},timeout=60,label=f)
             open(os.path.join(d,f+".xml"),"wb").write(raw)   # raw saved BEFORE parsing
             out["feeds"][f]=parse(raw); print(f,len(out["feeds"][f]["items"]))
         except Exception as e: print("FAIL",f,e,file=sys.stderr)
