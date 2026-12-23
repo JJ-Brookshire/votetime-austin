@@ -1,16 +1,163 @@
 {
  "date": "2026-12-22",
- "fetchedAt": "2026-12-22T00:13:26-06:00",
+ "fetchedAt": "2026-12-22T18:03:21-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/22/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "HB 1606 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01606I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to providing free full-day prekindergarten for certain children.",
+     "creator": "Bhojani"
+    },
+    {
+     "title": "HB 1607 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01607I.htm",
+     "pubDate": "",
+     "description": "Relating to the regulation of bleeding control stations in public schools.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1608 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01608I.htm",
+     "pubDate": "",
+     "description": "Relating to the credentialing of physicians and health care practitioners by managed care plan issuers.",
+     "creator": "Dean"
+    },
+    {
+     "title": "HB 1609 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01609I.htm",
+     "pubDate": "",
+     "description": "Relating to expedited credentialing of certain chiropractors by managed care plan issuers.",
+     "creator": "Dean"
+    },
+    {
+     "title": "HB 1610 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01610I.htm",
+     "pubDate": "",
+     "description": "Relating to the inclusion of information about active threat survival and roadway de-escalation in the curriculum of driver education and driving safety courses.",
+     "creator": "Orr"
+    },
+    {
+     "title": "HB 1611 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01611I.htm",
+     "pubDate": "",
+     "description": "Relating to the prohibited report or disclosure of certain health information by physicians and other health care providers.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1612 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01612I.htm",
+     "pubDate": "",
+     "description": "Relating to the allocation of housing tax credits to developments within proximate geographical areas.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1613 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01613I.htm",
+     "pubDate": "",
+     "description": "Relating to the use of a broker for the sale of real property by the Bexar County Hospital District.",
+     "creator": "Cortez"
+    },
+    {
+     "title": "HB 1614 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01614I.htm",
+     "pubDate": "",
+     "description": "Relating to the tenure and employment of faculty members at certain public institutions of higher education.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1615 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01615I.htm",
+     "pubDate": "",
+     "description": "Relating to providing a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of Texas.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1616 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01616I.htm",
+     "pubDate": "",
+     "description": "Relating to the establishment, administration, and use of the Texas land, water, and wildlife conservation account.",
+     "creator": "Curry"
+    },
+    {
+     "title": "HB 1617 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01617I.htm",
+     "pubDate": "",
+     "description": "Relating to the printing, shipping, and reproduction of open education resource instructional material for use by school districts.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HB 1618 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01618I.htm",
+     "pubDate": "",
+     "description": "Relating to requirements for notice advertising the sale of property to enforce a self-service storage facility lien.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HB 1619 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01619I.htm",
+     "pubDate": "",
+     "description": "Relating to the limitation on increases in the appraised value of a residence homestead for ad valorem taxation.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HB 1620 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01620I.htm",
+     "pubDate": "",
+     "description": "Relating to the recovery of certain expenses by an electric utility or a water and sewer utility in a rate proceeding.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HB 1621 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01621I.htm",
+     "pubDate": "",
+     "description": "Relating to the voting system used for early voting by mail.",
+     "creator": "Bucy"
+    },
+    {
+     "title": "HB 1622 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01622I.htm",
+     "pubDate": "",
+     "description": "Relating to reporting requirements regarding public school campus closures ordered by the commissioner of education and campus turnaround plans no longer required to be implemented.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1623 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01623I.htm",
+     "pubDate": "",
+     "description": "Relating to the applicability of certain design-build contracting options by certain municipalities.",
+     "creator": "Hernandez"
+    },
+    {
+     "title": "HB 1624 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01624I.htm",
+     "pubDate": "",
+     "description": "Relating to the unauthorized transportation of a firearm into Mexico; creating a criminal offense.",
+     "creator": "Bryant"
+    },
+    {
+     "title": "HCR 31 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HC00031I.htm",
+     "pubDate": "",
+     "description": "Designating the Village of Salado as the Scottish Capital of Texas for a 10-year period ending in 2037.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HJR 94 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00094I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to set a lower limit on the maximum appraised value of a residence homestead for ad valorem taxation.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HR 42 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00042I.htm",
+     "pubDate": "",
+     "description": "Commemorating the 100th anniversary of the University of Houston.",
+     "creator": "Ward Johnson"
     }
    ]
   },
@@ -18,11 +165,46 @@
    "channelDescription": "Bills filed on 12/22/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "SB 618 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00618I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to the transfer of certain state property from the Texas Department of Transportation to the University of Houston.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 619 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00619I.htm",
+     "pubDate": "",
+     "description": "Relating to the development of a severe weather adaptation plan by certain entities.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 620 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00620I.htm",
+     "pubDate": "",
+     "description": "Relating to the carrying of certain partially or wholly visible weapons on the premises of a public library; creating a criminal offense.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 621 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00621I.htm",
+     "pubDate": "",
+     "description": "Relating to employment restrictions for former Texas Commission on Environmental Quality employees; providing an administrative penalty.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 622 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00622I.htm",
+     "pubDate": "",
+     "description": "Relating to the authority of a municipality to authorize the creation or expansion of a political subdivision in the corporate boundaries or extraterritorial jurisdiction of the municipality.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 623 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00623I.htm",
+     "pubDate": "",
+     "description": "Relating to the financing of certain grocery stores by a public facility corporation.",
+     "creator": "Miles"
     }
    ]
   },
@@ -30,11 +212,214 @@
    "channelDescription": "Bill text published on 12/22/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
    "items": [
     {
-     "title": "No bill text has been published today.",
-     "link": "",
+     "title": "HB 1572 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01572I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to the use of average enrollment for purposes of the public school finance system.",
+     "creator": "Garibay"
+    },
+    {
+     "title": "HB 1605 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01605I.htm",
+     "pubDate": "",
+     "description": "Relating to mental health services for certain family members of military veterans who died on active duty.",
+     "creator": "Salinas"
+    },
+    {
+     "title": "HB 1606 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01606I.htm",
+     "pubDate": "",
+     "description": "Relating to providing free full-day prekindergarten for certain children.",
+     "creator": "Bhojani"
+    },
+    {
+     "title": "HB 1607 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01607I.htm",
+     "pubDate": "",
+     "description": "Relating to the regulation of bleeding control stations in public schools.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1608 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01608I.htm",
+     "pubDate": "",
+     "description": "Relating to the credentialing of physicians and health care practitioners by managed care plan issuers.",
+     "creator": "Dean"
+    },
+    {
+     "title": "HB 1609 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01609I.htm",
+     "pubDate": "",
+     "description": "Relating to expedited credentialing of certain chiropractors by managed care plan issuers.",
+     "creator": "Dean"
+    },
+    {
+     "title": "HB 1610 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01610I.htm",
+     "pubDate": "",
+     "description": "Relating to the inclusion of information about active threat survival and roadway de-escalation in the curriculum of driver education and driving safety courses.",
+     "creator": "Orr"
+    },
+    {
+     "title": "HB 1611 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01611I.htm",
+     "pubDate": "",
+     "description": "Relating to the prohibited report or disclosure of certain health information by physicians and other health care providers.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1612 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01612I.htm",
+     "pubDate": "",
+     "description": "Relating to the allocation of housing tax credits to developments within proximate geographical areas.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1613 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01613I.htm",
+     "pubDate": "",
+     "description": "Relating to the use of a broker for the sale of real property by the Bexar County Hospital District.",
+     "creator": "Cortez"
+    },
+    {
+     "title": "HB 1614 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01614I.htm",
+     "pubDate": "",
+     "description": "Relating to the tenure and employment of faculty members at certain public institutions of higher education.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1615 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01615I.htm",
+     "pubDate": "",
+     "description": "Relating to providing a cost-of-living adjustment applicable to certain benefits paid by the Employees Retirement System of Texas.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1616 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01616I.htm",
+     "pubDate": "",
+     "description": "Relating to the establishment, administration, and use of the Texas land, water, and wildlife conservation account.",
+     "creator": "Curry"
+    },
+    {
+     "title": "HB 1617 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01617I.htm",
+     "pubDate": "",
+     "description": "Relating to the printing, shipping, and reproduction of open education resource instructional material for use by school districts.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HB 1618 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01618I.htm",
+     "pubDate": "",
+     "description": "Relating to requirements for notice advertising the sale of property to enforce a self-service storage facility lien.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HB 1619 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01619I.htm",
+     "pubDate": "",
+     "description": "Relating to the limitation on increases in the appraised value of a residence homestead for ad valorem taxation.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HB 1620 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01620I.htm",
+     "pubDate": "",
+     "description": "Relating to the recovery of certain expenses by an electric utility or a water and sewer utility in a rate proceeding.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HB 1621 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01621I.htm",
+     "pubDate": "",
+     "description": "Relating to the voting system used for early voting by mail.",
+     "creator": "Bucy"
+    },
+    {
+     "title": "HB 1622 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01622I.htm",
+     "pubDate": "",
+     "description": "Relating to reporting requirements regarding public school campus closures ordered by the commissioner of education and campus turnaround plans no longer required to be implemented.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "HB 1623 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01623I.htm",
+     "pubDate": "",
+     "description": "Relating to the applicability of certain design-build contracting options by certain municipalities.",
+     "creator": "Hernandez"
+    },
+    {
+     "title": "HB 1624 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01624I.htm",
+     "pubDate": "",
+     "description": "Relating to the unauthorized transportation of a firearm into Mexico; creating a criminal offense.",
+     "creator": "Bryant"
+    },
+    {
+     "title": "HCR 31 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HC00031I.htm",
+     "pubDate": "",
+     "description": "Designating the Village of Salado as the Scottish Capital of Texas for a 10-year period ending in 2037.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HJR 94 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00094I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the legislature to set a lower limit on the maximum appraised value of a residence homestead for ad valorem taxation.",
+     "creator": "Buckley"
+    },
+    {
+     "title": "HR 42 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HR00042I.htm",
+     "pubDate": "",
+     "description": "Commemorating the 100th anniversary of the University of Houston.",
+     "creator": "Ward Johnson"
+    },
+    {
+     "title": "SB 618 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00618I.htm",
+     "pubDate": "",
+     "description": "Relating to the transfer of certain state property from the Texas Department of Transportation to the University of Houston.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 619 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00619I.htm",
+     "pubDate": "",
+     "description": "Relating to the development of a severe weather adaptation plan by certain entities.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 620 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00620I.htm",
+     "pubDate": "",
+     "description": "Relating to the carrying of certain partially or wholly visible weapons on the premises of a public library; creating a criminal offense.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 621 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00621I.htm",
+     "pubDate": "",
+     "description": "Relating to employment restrictions for former Texas Commission on Environmental Quality employees; providing an administrative penalty.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 622 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00622I.htm",
+     "pubDate": "",
+     "description": "Relating to the authority of a municipality to authorize the creation or expansion of a political subdivision in the corporate boundaries or extraterritorial jurisdiction of the municipality.",
+     "creator": "Miles"
+    },
+    {
+     "title": "SB 623 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00623I.htm",
+     "pubDate": "",
+     "description": "Relating to the financing of certain grocery stores by a public facility corporation.",
+     "creator": "Miles"
     }
    ]
   },
