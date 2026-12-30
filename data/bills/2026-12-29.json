@@ -1,16 +1,107 @@
 {
  "date": "2026-12-29",
- "fetchedAt": "2026-12-29T00:47:39-06:00",
+ "fetchedAt": "2026-12-29T18:02:19-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/29/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "HB 1651 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01651I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to increasing the criminal penalty for a peace officer who fails to report the suspected abuse, neglect, or exploitation of an elderly person or a person with a disability.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1652 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01652I.htm",
+     "pubDate": "",
+     "description": "Relating to a study on the coverage of certain infants under Medicaid.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1653 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01653I.htm",
+     "pubDate": "",
+     "description": "Relating to an electronic filing system for and the public availability of information in reports of political contributions and expenditures.",
+     "creator": "DeAyala"
+    },
+    {
+     "title": "HB 1654 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01654I.htm",
+     "pubDate": "",
+     "description": "Relating to underground facility safety; authorizing a civil penalty.",
+     "creator": "Gerdes"
+    },
+    {
+     "title": "HB 1655 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01655I.htm",
+     "pubDate": "",
+     "description": "Relating to an independent state audit of the collection, transfer, disposition, and use of school district excess local revenue.",
+     "creator": "Mizani"
+    },
+    {
+     "title": "HB 1656 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01656I.htm",
+     "pubDate": "",
+     "description": "Relating to a sales and use tax exemption for certain fire safety and carbon monoxide detection products.",
+     "creator": "Mizani"
+    },
+    {
+     "title": "HB 1657 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01657I.htm",
+     "pubDate": "",
+     "description": "Relating to requiring cultural inclusion as part of the social studies curriculum for public schools.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1658 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01658I.htm",
+     "pubDate": "",
+     "description": "Relating to creating abbreviated educator preparation programs for certification in marketing education and certification in health science technology education.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1659 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01659I.htm",
+     "pubDate": "",
+     "description": "Relating to registration and identification requirements for senior retirement community entrance and community liability for compliance with certain resident safety requirements.",
+     "creator": "Garcia Hernandez, Cassandra"
+    },
+    {
+     "title": "HB 1660 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01660I.htm",
+     "pubDate": "",
+     "description": "Relating to the rounding of cash payments made to or by a state agency or political subdivision of this state to the nearest zero or five cents.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1661 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01661I.htm",
+     "pubDate": "",
+     "description": "Relating to the construction of measurements of distance in codes, statutes, and rules subject to the Code Construction Act and in all civil statutes.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1662 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01662I.htm",
+     "pubDate": "",
+     "description": "Relating to notice to local law enforcement of assault causing bodily injury that occurs on public or private school property or at school-sponsored or school-related activities.",
+     "creator": "Leo Wilson"
+    },
+    {
+     "title": "HB 1663 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01663I.htm",
+     "pubDate": "",
+     "description": "Relating to an exemption from the prohibition against certain vendors doing business with a school district.",
+     "creator": "Leo Wilson"
+    },
+    {
+     "title": "HJR 96 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00096I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the rounding of cash payments made to or by this state or a political subdivision of this state to the nearest zero or five cents.",
+     "creator": "Tepper"
     }
    ]
   },
@@ -18,11 +109,11 @@
    "channelDescription": "Bills filed on 12/29/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "SB 624 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00624I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to a prohibition on the use of personalized dynamic pricing models by certain retailers in this state.",
+     "creator": "Rehmet"
     }
    ]
   },
@@ -30,11 +121,172 @@
    "channelDescription": "Bill text published on 12/29/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
    "items": [
     {
-     "title": "No bill text has been published today.",
-     "link": "",
+     "title": "HB 1642 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01642I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to program accessibility for female inmates of the Texas Department of Criminal Justice.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1643 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01643I.htm",
+     "pubDate": "",
+     "description": "Relating to the eligibility of an inmate for certain occupational licenses and the practice of certain occupations by an inmate of the Texas Department of Criminal Justice.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1644 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01644I.htm",
+     "pubDate": "",
+     "description": "Relating to benefits paid by the Teacher Retirement System of Texas.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1645 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01645I.htm",
+     "pubDate": "",
+     "description": "Relating to certain duties of a public institution of higher education in relation to the federal Public Service Loan Forgiveness Program.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1646 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01646I.htm",
+     "pubDate": "",
+     "description": "Relating to policies on the recess period in public schools.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1647 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01647I.htm",
+     "pubDate": "",
+     "description": "Relating to the award of diligent participation credit to defendants confined in a state jail felony facility.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1648 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01648I.htm",
+     "pubDate": "",
+     "description": "Relating to the use of personal leave during school holidays by certain school district employees.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1649 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01649I.htm",
+     "pubDate": "",
+     "description": "Relating to the payment of a fee for the administration of a bilingual education certificate examination.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1650 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01650I.htm",
+     "pubDate": "",
+     "description": "Relating to post-release housing for inmates released on parole or to mandatory supervision.",
+     "creator": "Childs"
+    },
+    {
+     "title": "HB 1651 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01651I.htm",
+     "pubDate": "",
+     "description": "Relating to increasing the criminal penalty for a peace officer who fails to report the suspected abuse, neglect, or exploitation of an elderly person or a person with a disability.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1652 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01652I.htm",
+     "pubDate": "",
+     "description": "Relating to a study on the coverage of certain infants under Medicaid.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1653 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01653I.htm",
+     "pubDate": "",
+     "description": "Relating to an electronic filing system for and the public availability of information in reports of political contributions and expenditures.",
+     "creator": "DeAyala"
+    },
+    {
+     "title": "HB 1654 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01654I.htm",
+     "pubDate": "",
+     "description": "Relating to underground facility safety; authorizing a civil penalty.",
+     "creator": "Gerdes"
+    },
+    {
+     "title": "HB 1655 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01655I.htm",
+     "pubDate": "",
+     "description": "Relating to an independent state audit of the collection, transfer, disposition, and use of school district excess local revenue.",
+     "creator": "Mizani"
+    },
+    {
+     "title": "HB 1656 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01656I.htm",
+     "pubDate": "",
+     "description": "Relating to a sales and use tax exemption for certain fire safety and carbon monoxide detection products.",
+     "creator": "Mizani"
+    },
+    {
+     "title": "HB 1657 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01657I.htm",
+     "pubDate": "",
+     "description": "Relating to requiring cultural inclusion as part of the social studies curriculum for public schools.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1658 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01658I.htm",
+     "pubDate": "",
+     "description": "Relating to creating abbreviated educator preparation programs for certification in marketing education and certification in health science technology education.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1659 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01659I.htm",
+     "pubDate": "",
+     "description": "Relating to registration and identification requirements for senior retirement community entrance and community liability for compliance with certain resident safety requirements.",
+     "creator": "Garcia Hernandez, Cassandra"
+    },
+    {
+     "title": "HB 1660 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01660I.htm",
+     "pubDate": "",
+     "description": "Relating to the rounding of cash payments made to or by a state agency or political subdivision of this state to the nearest zero or five cents.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "HB 1661 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01661I.htm",
+     "pubDate": "",
+     "description": "Relating to the construction of measurements of distance in codes, statutes, and rules subject to the Code Construction Act and in all civil statutes.",
+     "creator": "Vasut"
+    },
+    {
+     "title": "HB 1662 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01662I.htm",
+     "pubDate": "",
+     "description": "Relating to notice to local law enforcement of assault causing bodily injury that occurs on public or private school property or at school-sponsored or school-related activities.",
+     "creator": "Leo Wilson"
+    },
+    {
+     "title": "HB 1663 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01663I.htm",
+     "pubDate": "",
+     "description": "Relating to an exemption from the prohibition against certain vendors doing business with a school district.",
+     "creator": "Leo Wilson"
+    },
+    {
+     "title": "HJR 96 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HJ00096I.htm",
+     "pubDate": "",
+     "description": "Proposing a constitutional amendment to authorize the rounding of cash payments made to or by this state or a political subdivision of this state to the nearest zero or five cents.",
+     "creator": "Tepper"
+    },
+    {
+     "title": "SB 624 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00624I.htm",
+     "pubDate": "",
+     "description": "Relating to a prohibition on the use of personalized dynamic pricing models by certain retailers in this state.",
+     "creator": "Rehmet"
     }
    ]
   },
