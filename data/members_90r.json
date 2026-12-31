@@ -1,0 +1,913 @@
+{
+  "session": "90R",
+  "source": "Verified 90th Texas Legislature (2027) House (150) and Senate (31) member party rosters cross-checked across official Texas Legislature / 2026 general election results.",
+  "House": {
+    "Alders": {
+      "name": "Daniel Alders",
+      "district": 6,
+      "party": "R"
+    },
+    "Anchía": {
+      "name": "Rafael Anchía",
+      "district": 103,
+      "party": "D"
+    },
+    "Bailey": {
+      "name": "Brad Bailey",
+      "district": 15,
+      "party": "R"
+    },
+    "Barry": {
+      "name": "Jeff Barry",
+      "district": 29,
+      "party": "R"
+    },
+    "Bell, Keith": {
+      "name": "Keith Bell",
+      "district": 4,
+      "party": "R"
+    },
+    "Bernal": {
+      "name": "Diego Bernal",
+      "district": 123,
+      "party": "D"
+    },
+    "Bhojani": {
+      "name": "Salman Bhojani",
+      "district": 92,
+      "party": "D"
+    },
+    "Bonnen": {
+      "name": "Greg Bonnen",
+      "district": 24,
+      "party": "R"
+    },
+    "Bord": {
+      "name": "Stefanie Bord",
+      "district": 126,
+      "party": "D"
+    },
+    "Bowen": {
+      "name": "Scott Bowen",
+      "district": 129,
+      "party": "R"
+    },
+    "Bowers": {
+      "name": "Rhetta Bowers",
+      "district": 113,
+      "party": "D"
+    },
+    "Breaux": {
+      "name": "Darlene Breaux",
+      "district": 149,
+      "party": "D"
+    },
+    "Bryant": {
+      "name": "John Bryant",
+      "district": 114,
+      "party": "D"
+    },
+    "Buckley": {
+      "name": "Brad Buckley",
+      "district": 54,
+      "party": "R"
+    },
+    "Bucy": {
+      "name": "John Bucy III",
+      "district": 136,
+      "party": "D"
+    },
+    "Burrows": {
+      "name": "Dustin Burrows",
+      "district": 83,
+      "party": "R"
+    },
+    "Butler": {
+      "name": "Tom Butler",
+      "district": 128,
+      "party": "R"
+    },
+    "Callas": {
+      "name": "Ray Callas",
+      "district": 21,
+      "party": "R"
+    },
+    "Campos": {
+      "name": "Elizabeth Campos",
+      "district": 119,
+      "party": "D"
+    },
+    "Canales": {
+      "name": "Terry Canales",
+      "district": 40,
+      "party": "D"
+    },
+    "Carranza": {
+      "name": "Kristian Carranza",
+      "district": 118,
+      "party": "D"
+    },
+    "Carraway": {
+      "name": "Angie Carraway",
+      "district": 89,
+      "party": "D"
+    },
+    "Castellano": {
+      "name": "Cecilia Castellano",
+      "district": 80,
+      "party": "D"
+    },
+    "Childs": {
+      "name": "Staci Childs",
+      "district": 131,
+      "party": "D"
+    },
+    "Cole": {
+      "name": "Sheryl Cole",
+      "district": 46,
+      "party": "D"
+    },
+    "Collier": {
+      "name": "Nicole Collier",
+      "district": 95,
+      "party": "D"
+    },
+    "Cortez": {
+      "name": "Philip Cortez",
+      "district": 117,
+      "party": "D"
+    },
+    "Craddick": {
+      "name": "Tom Craddick",
+      "district": 82,
+      "party": "R"
+    },
+    "Curry": {
+      "name": "Pat Curry",
+      "district": 56,
+      "party": "R"
+    },
+    "Darby": {
+      "name": "Drew Darby",
+      "district": 72,
+      "party": "R"
+    },
+    "Davis, Aicha": {
+      "name": "Aicha Davis",
+      "district": 109,
+      "party": "D"
+    },
+    "Davis, Yvonne": {
+      "name": "Yvonne Davis",
+      "district": 111,
+      "party": "D"
+    },
+    "DeAyala": {
+      "name": "Mano DeAyala",
+      "district": 133,
+      "party": "R"
+    },
+    "Dean": {
+      "name": "Jay Dean",
+      "district": 7,
+      "party": "R"
+    },
+    "Dorazio": {
+      "name": "Mark Dorazio",
+      "district": 122,
+      "party": "R"
+    },
+    "Dudding": {
+      "name": "Janet Dudding",
+      "district": 14,
+      "party": "D"
+    },
+    "Dunn": {
+      "name": "Zack Dunn",
+      "district": 121,
+      "party": "D"
+    },
+    "Dutton": {
+      "name": "Harold Dutton Jr.",
+      "district": 142,
+      "party": "D"
+    },
+    "Evbagharu": {
+      "name": "Odus Evbagharu",
+      "district": 135,
+      "party": "D"
+    },
+    "Ezeonu": {
+      "name": "Junior Ezeonu",
+      "district": 101,
+      "party": "D"
+    },
+    "Fairly": {
+      "name": "Caroline Fairly",
+      "district": 87,
+      "party": "R"
+    },
+    "Flores": {
+      "name": "Lulu Flores",
+      "district": 51,
+      "party": "D"
+    },
+    "Frank": {
+      "name": "James Frank",
+      "district": 69,
+      "party": "R"
+    },
+    "Garcia Hernandez, Cassandra": {
+      "name": "Cassandra Hernandez",
+      "district": 115,
+      "party": "D"
+    },
+    "Garcia, Josey": {
+      "name": "Josey Garcia",
+      "district": 124,
+      "party": "D"
+    },
+    "Garcia, Linda": {
+      "name": "Linda Garcia",
+      "district": 107,
+      "party": "D"
+    },
+    "Garibay": {
+      "name": "Montserrat Garibay",
+      "district": 49,
+      "party": "D"
+    },
+    "Geesaman": {
+      "name": "Dennis Geesaman",
+      "district": 85,
+      "party": "R"
+    },
+    "Gerdes": {
+      "name": "Stan Gerdes",
+      "district": 17,
+      "party": "R"
+    },
+    "Geren": {
+      "name": "Charlie Geren",
+      "district": 99,
+      "party": "R"
+    },
+    "Gervin-Hawkins": {
+      "name": "Barbara Gervin-Hawkins",
+      "district": 120,
+      "party": "D"
+    },
+    "González, Jessica": {
+      "name": "Jessica González",
+      "district": 104,
+      "party": "D"
+    },
+    "González, Mary": {
+      "name": "Mary González",
+      "district": 75,
+      "party": "D"
+    },
+    "Guillen": {
+      "name": "Ryan Guillen",
+      "district": 31,
+      "party": "R"
+    },
+    "Gámez": {
+      "name": "Erin Gamez",
+      "district": 38,
+      "party": "D"
+    },
+    "Hardaway": {
+      "name": "Jay Hardaway",
+      "district": 71,
+      "party": "R"
+    },
+    "Harris": {
+      "name": "Cody Harris",
+      "district": 8,
+      "party": "R"
+    },
+    "Harrison": {
+      "name": "Brian Harrison",
+      "district": 10,
+      "party": "R"
+    },
+    "Hayes": {
+      "name": "Richard Hayes",
+      "district": 57,
+      "party": "R"
+    },
+    "Hefner": {
+      "name": "Cole Hefner",
+      "district": 5,
+      "party": "R"
+    },
+    "Herbert": {
+      "name": "Zach Herbert",
+      "district": 112,
+      "party": "D"
+    },
+    "Hernandez": {
+      "name": "Ana Hernandez",
+      "district": 143,
+      "party": "D"
+    },
+    "Holt": {
+      "name": "Janis Holt",
+      "district": 18,
+      "party": "R"
+    },
+    "Hopper": {
+      "name": "Andy Hopper",
+      "district": 64,
+      "party": "R"
+    },
+    "Howard": {
+      "name": "Donna Howard",
+      "district": 48,
+      "party": "D"
+    },
+    "Hunter": {
+      "name": "Todd Hunter",
+      "district": 32,
+      "party": "R"
+    },
+    "Ibanez": {
+      "name": "Sandy Ibanez",
+      "district": 28,
+      "party": "D"
+    },
+    "Isaac": {
+      "name": "Carrie Isaac",
+      "district": 73,
+      "party": "R"
+    },
+    "Jeffreys": {
+      "name": "Holly Jeffreys",
+      "district": 86,
+      "party": "R"
+    },
+    "Jimenez": {
+      "name": "Chris Jimenez",
+      "district": 52,
+      "party": "D"
+    },
+    "Johnson": {
+      "name": "Ann Johnson",
+      "district": 134,
+      "party": "D"
+    },
+    "Jones, Jolanda": {
+      "name": "Jolanda Jones",
+      "district": 147,
+      "party": "D"
+    },
+    "Jones, Venton": {
+      "name": "Venton Jones",
+      "district": 100,
+      "party": "D"
+    },
+    "Kellum": {
+      "name": "A'Yonna Kellum",
+      "district": 150,
+      "party": "D"
+    },
+    "Kerwin": {
+      "name": "Helen Kerwin",
+      "district": 58,
+      "party": "R"
+    },
+    "King": {
+      "name": "Ken King",
+      "district": 88,
+      "party": "R"
+    },
+    "Lalani": {
+      "name": "Suleman Lalani",
+      "district": 76,
+      "party": "D"
+    },
+    "Landgraf": {
+      "name": "Brooks Landgraf",
+      "district": 81,
+      "party": "R"
+    },
+    "Leach": {
+      "name": "Jeff Leach",
+      "district": 67,
+      "party": "R"
+    },
+    "Leo Wilson": {
+      "name": "Terri Leo-Wilson",
+      "district": 23,
+      "party": "R"
+    },
+    "Little": {
+      "name": "Mitch Little",
+      "district": 65,
+      "party": "R"
+    },
+    "Lomick": {
+      "name": "Ericka Lomick",
+      "district": 93,
+      "party": "D"
+    },
+    "Longoria": {
+      "name": "Oscar Longoria",
+      "district": 35,
+      "party": "D"
+    },
+    "Lopez-Resendez": {
+      "name": "Samantha Lopez-Resendez",
+      "district": 50,
+      "party": "D"
+    },
+    "Louderback": {
+      "name": "AJ Louderback",
+      "district": 30,
+      "party": "R"
+    },
+    "Lowe": {
+      "name": "David Lowe",
+      "district": 91,
+      "party": "R"
+    },
+    "Lozano": {
+      "name": "José Manuel Lozano",
+      "district": 43,
+      "party": "R"
+    },
+    "Luther": {
+      "name": "Shelley Luther",
+      "district": 62,
+      "party": "R"
+    },
+    "Manuel": {
+      "name": "Christian Manuel",
+      "district": 22,
+      "party": "D"
+    },
+    "Martinez": {
+      "name": "Armando Martinez",
+      "district": 39,
+      "party": "D"
+    },
+    "Martinez Fischer": {
+      "name": "Trey Martinez Fischer",
+      "district": 116,
+      "party": "D"
+    },
+    "McGee": {
+      "name": "Sara McGee",
+      "district": 132,
+      "party": "D"
+    },
+    "McLaughlin": {
+      "name": "Beth Llewellyn McLaughlin",
+      "district": 97,
+      "party": "D"
+    },
+    "Metcalf": {
+      "name": "Will Metcalf",
+      "district": 16,
+      "party": "R"
+    },
+    "Meyer": {
+      "name": "Morgan Meyer",
+      "district": 108,
+      "party": "R"
+    },
+    "Meza": {
+      "name": "Terry Meza",
+      "district": 105,
+      "party": "D"
+    },
+    "Mizani": {
+      "name": "Armin Mizani",
+      "district": 98,
+      "party": "R"
+    },
+    "Money": {
+      "name": "Brent Money",
+      "district": 2,
+      "party": "R"
+    },
+    "Moody": {
+      "name": "Joe Moody",
+      "district": 78,
+      "party": "D"
+    },
+    "Morales Shaw": {
+      "name": "Penny Morales Shaw",
+      "district": 148,
+      "party": "D"
+    },
+    "Morales, Christina": {
+      "name": "Christina Morales",
+      "district": 145,
+      "party": "D"
+    },
+    "Morales, Eddie": {
+      "name": "Eddie Morales",
+      "district": 74,
+      "party": "D"
+    },
+    "Morgan": {
+      "name": "Matt Morgan",
+      "district": 26,
+      "party": "R"
+    },
+    "Muñoz": {
+      "name": "Sergio Muñoz",
+      "district": 36,
+      "party": "D"
+    },
+    "O'Brien Duzan": {
+      "name": "Katie O'Brien Duzan",
+      "district": 94,
+      "party": "D"
+    },
+    "Ochoa": {
+      "name": "Oziel Ochoa",
+      "district": 37,
+      "party": "D"
+    },
+    "Olcott": {
+      "name": "Mike Olcott",
+      "district": 60,
+      "party": "R"
+    },
+    "Oliverson": {
+      "name": "Tom Oliverson",
+      "district": 130,
+      "party": "R"
+    },
+    "Ordaz": {
+      "name": "Claudia Ordaz",
+      "district": 79,
+      "party": "D"
+    },
+    "Orr": {
+      "name": "Angelia Orr",
+      "district": 13,
+      "party": "R"
+    },
+    "Patterson": {
+      "name": "Jared Patterson",
+      "district": 106,
+      "party": "R"
+    },
+    "Perez, Mary Ann": {
+      "name": "Mary Ann Perez",
+      "district": 144,
+      "party": "D"
+    },
+    "Perez, Vincent": {
+      "name": "Vince Perez",
+      "district": 77,
+      "party": "D"
+    },
+    "Pierson": {
+      "name": "Katrina Pierson",
+      "district": 33,
+      "party": "R"
+    },
+    "Plaisance": {
+      "name": "Kristen Plaisance",
+      "district": 3,
+      "party": "R"
+    },
+    "Plesa": {
+      "name": "Mihaela Plesa",
+      "district": 70,
+      "party": "D"
+    },
+    "Rabroker": {
+      "name": "Amelia Rabroker",
+      "district": 55,
+      "party": "D"
+    },
+    "Raymond": {
+      "name": "Richard Raymond",
+      "district": 42,
+      "party": "D"
+    },
+    "Reyna": {
+      "name": "Adrian Reyna",
+      "district": 125,
+      "party": "D"
+    },
+    "Reynolds": {
+      "name": "Ron Reynolds",
+      "district": 27,
+      "party": "D"
+    },
+    "Richardson": {
+      "name": "Keresa Richardson",
+      "district": 61,
+      "party": "R"
+    },
+    "Rodríguez Ramos": {
+      "name": "Ana-Maria Ramos",
+      "district": 102,
+      "party": "D"
+    },
+    "Romero": {
+      "name": "Ramon Romero Jr.",
+      "district": 90,
+      "party": "D"
+    },
+    "Rose": {
+      "name": "Toni Rose",
+      "district": 110,
+      "party": "D"
+    },
+    "Saenz": {
+      "name": "Stephanie Guerrero Saenz",
+      "district": 34,
+      "party": "D"
+    },
+    "Salinas": {
+      "name": "Julio Salinas",
+      "district": 41,
+      "party": "D"
+    },
+    "Schoolcraft": {
+      "name": "Alan Schoolcraft",
+      "district": 44,
+      "party": "R"
+    },
+    "Sethi": {
+      "name": "Pooja Sethi",
+      "district": 47,
+      "party": "D"
+    },
+    "Shaheen": {
+      "name": "Matt Shaheen",
+      "district": 66,
+      "party": "R"
+    },
+    "Shofner": {
+      "name": "Joanne Shofner",
+      "district": 11,
+      "party": "R"
+    },
+    "Simmons": {
+      "name": "Lauren Ashley Simmons",
+      "district": 146,
+      "party": "D"
+    },
+    "Slawson": {
+      "name": "Shelby Slawson",
+      "district": 59,
+      "party": "R"
+    },
+    "Smith": {
+      "name": "Tyler Smith",
+      "district": 138,
+      "party": "D"
+    },
+    "Spencer": {
+      "name": "Chris Spencer",
+      "district": 1,
+      "party": "R"
+    },
+    "Spiller": {
+      "name": "David Spiller",
+      "district": 68,
+      "party": "R"
+    },
+    "Tepper": {
+      "name": "Carl Tepper",
+      "district": 84,
+      "party": "R"
+    },
+    "Thigpen": {
+      "name": "Rocky Thigpen",
+      "district": 9,
+      "party": "R"
+    },
+    "Thompson": {
+      "name": "Senfronia Thompson",
+      "district": 141,
+      "party": "D"
+    },
+    "Troxclair": {
+      "name": "Ellen Troxclair",
+      "district": 19,
+      "party": "R"
+    },
+    "Turner": {
+      "name": "Ebony Turner",
+      "district": 96,
+      "party": "D"
+    },
+    "Vasut": {
+      "name": "Cody Vasut",
+      "district": 25,
+      "party": "R"
+    },
+    "Virdell": {
+      "name": "Wes Virdell",
+      "district": 53,
+      "party": "R"
+    },
+    "Walle": {
+      "name": "Armando Walle",
+      "district": 140,
+      "party": "D"
+    },
+    "Ward Johnson": {
+      "name": "Charlene Ward Johnson",
+      "district": 139,
+      "party": "D"
+    },
+    "Wharton": {
+      "name": "Trey Wharton",
+      "district": 12,
+      "party": "R"
+    },
+    "Williams": {
+      "name": "Michelle Williams",
+      "district": 127,
+      "party": "D"
+    },
+    "Wilson": {
+      "name": "Terry Wilson",
+      "district": 20,
+      "party": "R"
+    },
+    "Wooten": {
+      "name": "Denise Wooten",
+      "district": 63,
+      "party": "D"
+    },
+    "Wu": {
+      "name": "Gene Wu",
+      "district": 137,
+      "party": "D"
+    },
+    "Zwiener": {
+      "name": "Erin Zwiener",
+      "district": 45,
+      "party": "D"
+    }
+  },
+  "Senate": {
+    "Alvarado": {
+      "name": "Carol Alvarado",
+      "district": 6,
+      "party": "D"
+    },
+    "Ashby": {
+      "name": "Trent Ashby",
+      "district": 3,
+      "party": "R"
+    },
+    "Bettencourt": {
+      "name": "Paul Bettencourt",
+      "district": 7,
+      "party": "R"
+    },
+    "Blanco": {
+      "name": "César Blanco",
+      "district": 29,
+      "party": "D"
+    },
+    "Campbell": {
+      "name": "Donna Campbell",
+      "district": 25,
+      "party": "R"
+    },
+    "Cook, David": {
+      "name": "David Cook",
+      "district": 22,
+      "party": "R"
+    },
+    "Cook, Molly": {
+      "name": "Molly Cook",
+      "district": 15,
+      "party": "D"
+    },
+    "Eckhardt": {
+      "name": "Sarah Eckhardt",
+      "district": 14,
+      "party": "D"
+    },
+    "Flores": {
+      "name": "Pete Flores",
+      "district": 24,
+      "party": "R"
+    },
+    "Gutierrez": {
+      "name": "Roland Gutierrez",
+      "district": 19,
+      "party": "D"
+    },
+    "Hagenbuch": {
+      "name": "Brent Hagenbuch",
+      "district": 30,
+      "party": "R"
+    },
+    "Hall": {
+      "name": "Bob Hall",
+      "district": 2,
+      "party": "R"
+    },
+    "Hinojosa, Adam": {
+      "name": "Adam Hinojosa",
+      "district": 27,
+      "party": "R"
+    },
+    "Hinojosa, Juan \"Chuy\"": {
+      "name": "Juan \"Chuy\" Hinojosa",
+      "district": 20,
+      "party": "D"
+    },
+    "Huffman": {
+      "name": "Joan Huffman",
+      "district": 17,
+      "party": "R"
+    },
+    "Hughes": {
+      "name": "Bryan Hughes",
+      "district": 1,
+      "party": "R"
+    },
+    "Johnson": {
+      "name": "Nathan Johnson",
+      "district": 16,
+      "party": "D"
+    },
+    "King": {
+      "name": "Phil King",
+      "district": 10,
+      "party": "R"
+    },
+    "Kolkhorst": {
+      "name": "Lois Kolkhorst",
+      "district": 18,
+      "party": "R"
+    },
+    "Ligon": {
+      "name": "Brett Ligon",
+      "district": 4,
+      "party": "R"
+    },
+    "Menéndez": {
+      "name": "José Menéndez",
+      "district": 26,
+      "party": "D"
+    },
+    "Miles": {
+      "name": "Borris Miles",
+      "district": 13,
+      "party": "D"
+    },
+    "Parker": {
+      "name": "Tan Parker",
+      "district": 12,
+      "party": "R"
+    },
+    "Paul": {
+      "name": "Dennis Paul",
+      "district": 11,
+      "party": "R"
+    },
+    "Paxton": {
+      "name": "Angela Paxton",
+      "district": 8,
+      "party": "R"
+    },
+    "Perry": {
+      "name": "Charles Perry",
+      "district": 28,
+      "party": "R"
+    },
+    "Rehmet": {
+      "name": "Taylor Rehmet",
+      "district": 9,
+      "party": "D"
+    },
+    "Schwertner": {
+      "name": "Charles Schwertner",
+      "district": 5,
+      "party": "R"
+    },
+    "Sparks": {
+      "name": "Kevin Sparks",
+      "district": 31,
+      "party": "R"
+    },
+    "West": {
+      "name": "Royce West",
+      "district": 23,
+      "party": "D"
+    },
+    "Zaffirini": {
+      "name": "Judith Zaffirini",
+      "district": 21,
+      "party": "D"
+    }
+  }
+}
