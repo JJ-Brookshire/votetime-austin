@@ -1,16 +1,37 @@
 {
  "date": "2026-12-30",
- "fetchedAt": "2026-12-30T00:15:39-06:00",
+ "fetchedAt": "2026-12-30T18:00:19-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/30/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "HB 1664 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01664I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to a duty to contract for election services furnished for an election held on the first Saturday in May in an even-numbered year.",
+     "creator": "Kerwin"
+    },
+    {
+     "title": "HB 1665 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01665I.htm",
+     "pubDate": "",
+     "description": "Relating to the civil prosecution of offenses involving certain municipal parking ordinances; authorizing a civil fine.",
+     "creator": "Perez, Mary Ann"
+    },
+    {
+     "title": "HB 1666 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01666I.htm",
+     "pubDate": "",
+     "description": "Relating to the offense of passing certain vehicles on a highway.",
+     "creator": "Perez, Mary Ann"
+    },
+    {
+     "title": "HB 1667 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01667I.htm",
+     "pubDate": "",
+     "description": "Relating to a contract between a private vendor and the Texas Department of Motor Vehicles for certain license plate services; authorizing a fee.",
+     "creator": "Perez, Mary Ann"
     }
    ]
   },
@@ -30,11 +51,32 @@
    "channelDescription": "Bill text published on 12/30/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
    "items": [
     {
-     "title": "No bill text has been published today.",
-     "link": "",
+     "title": "HB 1664 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01664I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to a duty to contract for election services furnished for an election held on the first Saturday in May in an even-numbered year.",
+     "creator": "Kerwin"
+    },
+    {
+     "title": "HB 1665 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01665I.htm",
+     "pubDate": "",
+     "description": "Relating to the civil prosecution of offenses involving certain municipal parking ordinances; authorizing a civil fine.",
+     "creator": "Perez, Mary Ann"
+    },
+    {
+     "title": "HB 1666 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01666I.htm",
+     "pubDate": "",
+     "description": "Relating to the offense of passing certain vehicles on a highway.",
+     "creator": "Perez, Mary Ann"
+    },
+    {
+     "title": "HB 1667 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01667I.htm",
+     "pubDate": "",
+     "description": "Relating to a contract between a private vendor and the Texas Department of Motor Vehicles for certain license plate services; authorizing a fee.",
+     "creator": "Perez, Mary Ann"
     }
    ]
   },
