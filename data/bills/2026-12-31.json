@@ -1,16 +1,37 @@
 {
  "date": "2026-12-31",
- "fetchedAt": "2026-12-31T00:18:01-06:00",
+ "fetchedAt": "2026-12-31T18:00:17-06:00",
  "feeds": {
   "todaysfiledhouse": {
    "channelDescription": "Bills filed on 12/31/2026. An appearance of a bill on this list is a result of it being filed by a representative or senator.",
    "items": [
     {
-     "title": "No bills have been filed today.",
-     "link": "",
+     "title": "HB 1668 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01668I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to labeling requirements for compounded drug products.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1669 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01669I.htm",
+     "pubDate": "",
+     "description": "Relating to the prohibition of duplicate magistration hearings for the same arrest, direct county intake for state-law offenses, and requiring single, unified intake and magistration process in large counties.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1670 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01670I.htm",
+     "pubDate": "",
+     "description": "Relating to disclosure and reporting requirements for the education savings account program.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1671 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01671I.htm",
+     "pubDate": "",
+     "description": "Relating to the exemption from sales and use taxes for certain aircraft components and other property required for normal aircraft operations.",
+     "creator": "Martinez"
     }
    ]
   },
@@ -30,11 +51,32 @@
    "channelDescription": "Bill text published on 12/31/2026. An appearance of a bill on this list is due to a new bill being posted, introduction of a new version, or modifications to the format of an existing version.",
    "items": [
     {
-     "title": "No bill text has been published today.",
-     "link": "",
+     "title": "HB 1668 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01668I.htm",
      "pubDate": "",
-     "description": "",
-     "creator": ""
+     "description": "Relating to labeling requirements for compounded drug products.",
+     "creator": "Gervin-Hawkins"
+    },
+    {
+     "title": "HB 1669 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01669I.htm",
+     "pubDate": "",
+     "description": "Relating to the prohibition of duplicate magistration hearings for the same arrest, direct county intake for state-law offenses, and requiring single, unified intake and magistration process in large counties.",
+     "creator": "Campos"
+    },
+    {
+     "title": "HB 1670 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01670I.htm",
+     "pubDate": "",
+     "description": "Relating to disclosure and reporting requirements for the education savings account program.",
+     "creator": "Plesa"
+    },
+    {
+     "title": "HB 1671 Introduced",
+     "link": "https://capitol.texas.gov/tlodocs/90R/billtext/html/HB01671I.htm",
+     "pubDate": "",
+     "description": "Relating to the exemption from sales and use taxes for certain aircraft components and other property required for normal aircraft operations.",
+     "creator": "Martinez"
     }
    ]
   },
